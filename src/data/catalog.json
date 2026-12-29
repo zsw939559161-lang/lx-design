@@ -1,0 +1,5231 @@
+{
+  "version": "1.0.31",
+  "fileKey": "vUmsVJi5pLMo969BHGlbeD",
+  "components": {
+    "Avatar": {
+      "name": "Avatar",
+      "label": "头像",
+      "module": "Avatar",
+      "properties": {
+        "样式": "appearance",
+        "圆形": "circular",
+        "尺寸": "size"
+      },
+      "variants": [
+        {
+          "nodeId": "110:4756",
+          "componentKey": "915b8eadb3bc2c152e38e5a638abf70c4173bfd7",
+          "props": {
+            "appearance": "icon",
+            "circular": false,
+            "size": "56"
+          }
+        },
+        {
+          "nodeId": "110:4748",
+          "componentKey": "328d9da597ad484f03b67b78921342bde65e5201",
+          "props": {
+            "appearance": "icon",
+            "circular": false,
+            "size": "48"
+          }
+        },
+        {
+          "nodeId": "110:4742",
+          "componentKey": "454023fb3e3360cae25c4d0eb20a9ea0f55e4436",
+          "props": {
+            "appearance": "icon",
+            "circular": false,
+            "size": "40"
+          }
+        },
+        {
+          "nodeId": "110:4744",
+          "componentKey": "1e123af137b9560ef537088f06d13a5c1294753f",
+          "props": {
+            "appearance": "icon",
+            "circular": false,
+            "size": "32"
+          }
+        },
+        {
+          "nodeId": "110:4755",
+          "componentKey": "c3ab4c4532fbe3acefc05d1ffa8e4fc9288a7a78",
+          "props": {
+            "appearance": "icon",
+            "circular": false,
+            "size": "24"
+          }
+        },
+        {
+          "nodeId": "110:4738",
+          "componentKey": "4708330090f83d7027e10d904e63e74258bbc0e3",
+          "props": {
+            "appearance": "文案",
+            "circular": false,
+            "size": "56"
+          }
+        },
+        {
+          "nodeId": "110:4736",
+          "componentKey": "d8bac0e251bb6aecb0069b615d397f48c428ebd1",
+          "props": {
+            "appearance": "文案",
+            "circular": false,
+            "size": "48"
+          }
+        },
+        {
+          "nodeId": "110:4741",
+          "componentKey": "fe12ed5d64a7f2e2b791aedbdd59339e4ec56416",
+          "props": {
+            "appearance": "文案",
+            "circular": false,
+            "size": "40"
+          }
+        },
+        {
+          "nodeId": "110:4754",
+          "componentKey": "740bc7819d11d096bc22d29df8839f4cce4410f9",
+          "props": {
+            "appearance": "文案",
+            "circular": false,
+            "size": "32"
+          }
+        },
+        {
+          "nodeId": "110:4730",
+          "componentKey": "11ef375cc6643a472be2687a7db820adaae4352a",
+          "props": {
+            "appearance": "文案",
+            "circular": false,
+            "size": "24"
+          }
+        },
+        {
+          "nodeId": "110:4750",
+          "componentKey": "57d81cbbfd308dc7037cbec1d2ef857cc314f5d0",
+          "props": {
+            "appearance": "头像",
+            "circular": false,
+            "size": "56"
+          }
+        },
+        {
+          "nodeId": "110:4734",
+          "componentKey": "f46db6fc3d11703bc8aa36111635511589e9adec",
+          "props": {
+            "appearance": "头像",
+            "circular": false,
+            "size": "48"
+          }
+        },
+        {
+          "nodeId": "110:4739",
+          "componentKey": "d9b917ba8fc3f15639a63d7e9e9602f756513a61",
+          "props": {
+            "appearance": "头像",
+            "circular": false,
+            "size": "40"
+          }
+        },
+        {
+          "nodeId": "110:4732",
+          "componentKey": "67fc752bed4682a692a058203a31dda01241c9d9",
+          "props": {
+            "appearance": "头像",
+            "circular": false,
+            "size": "32"
+          }
+        },
+        {
+          "nodeId": "110:4733",
+          "componentKey": "1e79d0365470d9364bc4410f99c23530328ed1f1",
+          "props": {
+            "appearance": "头像",
+            "circular": false,
+            "size": "24"
+          }
+        },
+        {
+          "nodeId": "110:4752",
+          "componentKey": "812d28344d0d0872947cbfa186acaeeed8d3f712",
+          "props": {
+            "appearance": "icon",
+            "circular": true,
+            "size": "56"
+          }
+        },
+        {
+          "nodeId": "110:4758",
+          "componentKey": "7baca12dfe5a410523dcb8a2ca91d4047f9250cd",
+          "props": {
+            "appearance": "icon",
+            "circular": true,
+            "size": "48"
+          }
+        },
+        {
+          "nodeId": "110:4751",
+          "componentKey": "99ad4b5b988310c09e10cb46eb72291f62f87ea4",
+          "props": {
+            "appearance": "icon",
+            "circular": true,
+            "size": "40"
+          }
+        },
+        {
+          "nodeId": "110:4735",
+          "componentKey": "ed96ece5698584003d7414fac6bc3122722c835e",
+          "props": {
+            "appearance": "icon",
+            "circular": true,
+            "size": "32"
+          }
+        },
+        {
+          "nodeId": "110:4747",
+          "componentKey": "2b39310e61ad240f0cdfca048e0f4dfb7949fb51",
+          "props": {
+            "appearance": "icon",
+            "circular": true,
+            "size": "24"
+          }
+        },
+        {
+          "nodeId": "110:4753",
+          "componentKey": "c15f155307da120152b6dc7c63aabead04cdea45",
+          "props": {
+            "appearance": "文案",
+            "circular": true,
+            "size": "56"
+          }
+        },
+        {
+          "nodeId": "110:4745",
+          "componentKey": "1ad4671fdcdadbb357a181a4c5bfc617f0482629",
+          "props": {
+            "appearance": "文案",
+            "circular": true,
+            "size": "48"
+          }
+        },
+        {
+          "nodeId": "110:4740",
+          "componentKey": "9ef58bbc8a07acdc287e6cf8ad205bd9202b3247",
+          "props": {
+            "appearance": "文案",
+            "circular": true,
+            "size": "40"
+          }
+        },
+        {
+          "nodeId": "110:4746",
+          "componentKey": "c45641dfb8b5f1837445f6d6eee2258b0f784e9d",
+          "props": {
+            "appearance": "文案",
+            "circular": true,
+            "size": "32"
+          }
+        },
+        {
+          "nodeId": "110:4757",
+          "componentKey": "95115e5e79acfb3716633070ff8d9e28880eb345",
+          "props": {
+            "appearance": "文案",
+            "circular": true,
+            "size": "24"
+          }
+        },
+        {
+          "nodeId": "110:4749",
+          "componentKey": "b70c7f97a616222d688de5a92238f880dec26573",
+          "props": {
+            "appearance": "头像",
+            "circular": true,
+            "size": "56"
+          }
+        },
+        {
+          "nodeId": "110:4743",
+          "componentKey": "eeb8d7a363b4971b84a1da32e3fe879646843a7b",
+          "props": {
+            "appearance": "头像",
+            "circular": true,
+            "size": "48"
+          }
+        },
+        {
+          "nodeId": "110:4737",
+          "componentKey": "7befbe13cb4b28fe6361f34532c22692778a1770",
+          "props": {
+            "appearance": "头像",
+            "circular": true,
+            "size": "40"
+          }
+        },
+        {
+          "nodeId": "110:4731",
+          "componentKey": "a26649b312d05cd42d5cc7756859d8d56cbf8582",
+          "props": {
+            "appearance": "头像",
+            "circular": true,
+            "size": "32"
+          }
+        },
+        {
+          "nodeId": "110:4729",
+          "componentKey": "49df6971135aed2c986e3218a92a40852ba2c555",
+          "props": {
+            "appearance": "头像",
+            "circular": true,
+            "size": "24"
+          }
+        }
+      ]
+    },
+    "Badge": {
+      "name": "Badge",
+      "label": "徽标",
+      "module": "Badge",
+      "properties": {
+        "白边框": "whiteBorder",
+        "小红点": "appearance",
+        "文本": "appearance",
+        "⬑ 单数": "appearance"
+      },
+      "variants": [
+        {
+          "nodeId": "110:4791",
+          "componentKey": "4f3f4c2795ba80bc582bd88f08ce5f1a0a93a824",
+          "props": {
+            "appearance": "小红点",
+            "whiteBorder": false
+          }
+        },
+        {
+          "nodeId": "110:4793",
+          "componentKey": "76dcaad0f4df6005b495964e016e1e8b5d70c509",
+          "props": {
+            "appearance": "小红点",
+            "whiteBorder": true
+          }
+        },
+        {
+          "nodeId": "110:4795",
+          "componentKey": "88fcd79ee5da73923d73237e5c3318cace1a2af3",
+          "props": {
+            "appearance": "单数",
+            "whiteBorder": false
+          }
+        },
+        {
+          "nodeId": "110:4797",
+          "componentKey": "6ad6c59ca8f406778ba26f30d1191ffc5ef270f6",
+          "props": {
+            "appearance": "单数",
+            "whiteBorder": true
+          }
+        },
+        {
+          "nodeId": "110:4799",
+          "componentKey": "14f7b7f1bd28b6e8e6c238e3dd23140536cfef56",
+          "props": {
+            "appearance": "多字符",
+            "whiteBorder": false
+          }
+        },
+        {
+          "nodeId": "110:4801",
+          "componentKey": "7ce29c216807620c6b1937d8730aada0f4dfceca",
+          "props": {
+            "appearance": "多字符",
+            "whiteBorder": true
+          }
+        }
+      ]
+    },
+    "BottomBar": {
+      "name": "BottomBar",
+      "label": "吸底按钮",
+      "module": "BottomBar",
+      "properties": {
+        "按钮数量": "layout"
+      },
+      "variants": [
+        {
+          "nodeId": "135:2869",
+          "componentKey": "a98c2a1c8ec9ed00dfa9dfb8e1d645d9115dbd8d",
+          "props": {
+            "layout": "1"
+          }
+        },
+        {
+          "nodeId": "135:2870",
+          "componentKey": "ccfc0f1faae6462697901ac561c4257c59f5696f",
+          "props": {
+            "layout": "2"
+          }
+        },
+        {
+          "nodeId": "135:2868",
+          "componentKey": "e3f7115aaeb967b8ad38965c875d9442e903c871",
+          "props": {
+            "layout": "3"
+          }
+        },
+        {
+          "nodeId": "135:2867",
+          "componentKey": "f0e0cf7fdb19fc0d8a5b44c64c1fa3b2e78e8284",
+          "props": {
+            "layout": "4"
+          }
+        }
+      ]
+    },
+    "EmptyImage": {
+      "name": "EmptyImage",
+      "label": "空状态图片",
+      "module": "Empty",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "181:13695",
+          "componentKey": "70fc5f699a86928551c94ff5862bd2672c6e8b4c",
+          "props": {
+            "state": "无搜索"
+          }
+        },
+        {
+          "nodeId": "181:13694",
+          "componentKey": "247749076ecb4bcfe42a5000bcadd27acbee566b",
+          "props": {
+            "state": "无消息"
+          }
+        },
+        {
+          "nodeId": "181:15072",
+          "componentKey": "22d87869e3b1cc8dd825bacdbf26aeb54dc3cfc3",
+          "props": {
+            "state": "无网络"
+          }
+        },
+        {
+          "nodeId": "181:15082",
+          "componentKey": "0e92723312ccd9b001fd4a13da5edc680288ed29",
+          "props": {
+            "state": "无定位"
+          }
+        },
+        {
+          "nodeId": "181:15196",
+          "componentKey": "8c97c56e1651e85da10d895178caa350f599ecc5",
+          "props": {
+            "state": "无订单"
+          }
+        },
+        {
+          "nodeId": "181:15201",
+          "componentKey": "e0c944ad7a0795f0f701722f7262787bef4864f5",
+          "props": {
+            "state": "无课程"
+          }
+        },
+        {
+          "nodeId": "181:15204",
+          "componentKey": "c13965dcf7ac5b8a03e27e89807a0123e9323896",
+          "props": {
+            "state": "无权限"
+          }
+        }
+      ]
+    },
+    "Empty": {
+      "name": "Empty",
+      "label": "空状态",
+      "module": "Empty",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "181:15078",
+          "componentKey": "13e4f987c13fc2d8d20da77ccd53b39b076188b0",
+          "props": {}
+        }
+      ]
+    },
+    "Divider": {
+      "name": "Divider",
+      "label": "分割线",
+      "module": "Divider",
+      "properties": {},
+      "variants": []
+    },
+    "Button": {
+      "name": "Button",
+      "label": "按钮",
+      "module": "Button",
+      "properties": {
+        "场景": "scene",
+        "尺寸": "size",
+        "状态": "state",
+        "圆角": "rounded",
+        "icon#21:1": "icon",
+        "Text#21:50": "children"
+      },
+      "variants": [
+        {
+          "nodeId": "16:6252",
+          "componentKey": "7ad71d23e4f849ef1319384cfb90cd7c2d3dcb4e",
+          "props": {
+            "scene": "主按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12714",
+          "componentKey": "686a65a0ddf0c1ec462bd95feae75c2815045b74",
+          "props": {
+            "scene": "主按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6296",
+          "componentKey": "ee8f2b513d227e0a2619146c14f1e715822ed069",
+          "props": {
+            "scene": "主按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12717",
+          "componentKey": "d41c5833addad48f8e4c993a461ea8e86cedc974",
+          "props": {
+            "scene": "主按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6313",
+          "componentKey": "6e59813297504c284c59c8bde0bbd7655fa749a2",
+          "props": {
+            "scene": "主按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12720",
+          "componentKey": "4db3a3c0a6ba48fa370f7ab71c16b4df7bcee306",
+          "props": {
+            "scene": "主按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6253",
+          "componentKey": "28354dddd3d8ca4b7d00773c13bb99b1ff3c45cc",
+          "props": {
+            "scene": "主按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12723",
+          "componentKey": "c39f0504d674a4a47de4862e9ff8aaae8517f437",
+          "props": {
+            "scene": "主按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6355",
+          "componentKey": "84e139a74ac49f127274c6b4a79d28aea66b70f1",
+          "props": {
+            "scene": "主按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12726",
+          "componentKey": "e4c00e25c67cb4fd65c7e3d0b8daf13ccad5e99a",
+          "props": {
+            "scene": "主按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6323",
+          "componentKey": "44b30d3b3955a5d5569ea07a311ad21f58f54b0b",
+          "props": {
+            "scene": "主按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12729",
+          "componentKey": "c191a534d7fe8782dd86213ec7ca38f16aca1839",
+          "props": {
+            "scene": "主按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6251",
+          "componentKey": "76a01ea9e99be1f0f44a7c24ad87c04e49bfe72c",
+          "props": {
+            "scene": "主按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12732",
+          "componentKey": "b2addf0b5c6d1bb0e4c5e6f9d21d16cbb39a3121",
+          "props": {
+            "scene": "主按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6371",
+          "componentKey": "edad99330da5a8bb6a464355b1f87eef7747c9d2",
+          "props": {
+            "scene": "主按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12738",
+          "componentKey": "42072037e2a8c2aa7258ce1aca0adb616e9c6baa",
+          "props": {
+            "scene": "主按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6403",
+          "componentKey": "dc1610377812219bc909d047ef04303d809e4417",
+          "props": {
+            "scene": "主按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12735",
+          "componentKey": "97f28071d697e7407617d02978e7351c4a5c9596",
+          "props": {
+            "scene": "主按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6250",
+          "componentKey": "0c8ebdbef77e9bfe78e00035a7d98ce01abd8563",
+          "props": {
+            "scene": "主按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12741",
+          "componentKey": "e4d11dce2198d991e6b904a2df3f5b9f5b2ca3c3",
+          "props": {
+            "scene": "主按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6419",
+          "componentKey": "0bf282252aa8b20a61c4769d7d07f25bafac9734",
+          "props": {
+            "scene": "主按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12747",
+          "componentKey": "e2aa8d5e21f15d7359f8855014d91d7156e667a2",
+          "props": {
+            "scene": "主按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6435",
+          "componentKey": "43ec1c6e99956c28e84351ed2987a621a1f411ac",
+          "props": {
+            "scene": "主按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12744",
+          "componentKey": "87779f1de1ce2aac910dfe132c369e8e35f55246",
+          "props": {
+            "scene": "主按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6254",
+          "componentKey": "577d2ff72c321a34ec8e4038727b3ee24428bf68",
+          "props": {
+            "scene": "次按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12687",
+          "componentKey": "51ef0c7809a7d4d210080d4576a996ddcc41d9c3",
+          "props": {
+            "scene": "次按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6290",
+          "componentKey": "dc7b558224f9bdb1dd04c9b60592be4a24faf5a3",
+          "props": {
+            "scene": "次按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12690",
+          "componentKey": "e6a8e8d83756afc7a90bca9c67c93184e71048fe",
+          "props": {
+            "scene": "次按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6307",
+          "componentKey": "1c06b7573c5e33467beb9a79122642ae99a73394",
+          "props": {
+            "scene": "次按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12693",
+          "componentKey": "c241792d8fe46372570d9d581573e4b47b2435ae",
+          "props": {
+            "scene": "次按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6249",
+          "componentKey": "0ad49571c7a303dd7ddd8ea2c319605966228b35",
+          "props": {
+            "scene": "次按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12750",
+          "componentKey": "c89203e8952ffeef02ecef303a04a4c05cf56d4c",
+          "props": {
+            "scene": "次按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6357",
+          "componentKey": "ecc500fde035f271a3668443b307baa8b900f8c0",
+          "props": {
+            "scene": "次按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12753",
+          "componentKey": "dbf249e35298369c42971eb2026fbb7a3e96d79d",
+          "props": {
+            "scene": "次按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6325",
+          "componentKey": "debe018a57f3dd26e636960d04eb29a0c477d1aa",
+          "props": {
+            "scene": "次按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12756",
+          "componentKey": "ab902db7edeffd547d2d197994645277173e2721",
+          "props": {
+            "scene": "次按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6248",
+          "componentKey": "608776c78cc4222fe55e0b4ed4fde260af2b39ff",
+          "props": {
+            "scene": "次按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12777",
+          "componentKey": "5c3cf4bc0bba56b5d1154feca14a8eae35294525",
+          "props": {
+            "scene": "次按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6373",
+          "componentKey": "71bd3c058f63f0f88a601a63c6553510ccbee8b4",
+          "props": {
+            "scene": "次按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12783",
+          "componentKey": "20cc536185d6a2743ca37731f8978aeba5e80ead",
+          "props": {
+            "scene": "次按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6405",
+          "componentKey": "481346194f69dd1054fee3249e968da3cdc7e7d8",
+          "props": {
+            "scene": "次按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12780",
+          "componentKey": "a3058aaca69fe37cc88dff96330380245e488833",
+          "props": {
+            "scene": "次按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6247",
+          "componentKey": "e90431a47b9d061477528ca4d57a5d8548dbc75f",
+          "props": {
+            "scene": "次按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12804",
+          "componentKey": "38b43b5702eedafddfb2259e4b673e35368f8c5e",
+          "props": {
+            "scene": "次按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6421",
+          "componentKey": "cbd7ee264fb3c69d5e63f14d2a82382ed81c107e",
+          "props": {
+            "scene": "次按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12810",
+          "componentKey": "14cf27d43c188e9d3b5838d0d7b85e887f7dba2e",
+          "props": {
+            "scene": "次按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6437",
+          "componentKey": "ad8d0943071e4130bf964e29faa912151598c54a",
+          "props": {
+            "scene": "次按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12807",
+          "componentKey": "f4a2bcc07066bbc141f637ac6d61170a36c5170b",
+          "props": {
+            "scene": "次按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6258",
+          "componentKey": "e453e2ae4966f9217e82b30fa2f5748a9431e3b2",
+          "props": {
+            "scene": "线框按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12696",
+          "componentKey": "cf801f2c240f2ae8e8ab9cb46fa60574ddbf3b7a",
+          "props": {
+            "scene": "线框按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6292",
+          "componentKey": "acf32d1da248fe21c730ffed66d92bd7749d8f22",
+          "props": {
+            "scene": "线框按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12699",
+          "componentKey": "cc7d910b081bace263439a6819b9142d605ee860",
+          "props": {
+            "scene": "线框按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6309",
+          "componentKey": "a9be83cf89d21a8fa638a0d6e04c197ef8ba909d",
+          "props": {
+            "scene": "线框按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12702",
+          "componentKey": "24714dc75d6992652e35ad480c00726fecb17f13",
+          "props": {
+            "scene": "线框按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6266",
+          "componentKey": "915298b6033fdb1bcef9d5646de87baf076c0628",
+          "props": {
+            "scene": "线框按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12759",
+          "componentKey": "39e3ed6117bb926e73487c1c02192253b877eb2e",
+          "props": {
+            "scene": "线框按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6359",
+          "componentKey": "ceebb5a8d591c87f13a8e7787ee8e7b54fe4422b",
+          "props": {
+            "scene": "线框按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12762",
+          "componentKey": "a10633fbe79b23d7b2d69783601b9632427c6631",
+          "props": {
+            "scene": "线框按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6327",
+          "componentKey": "c39fe8bcce995ee43156a9fee28d14c9144f6896",
+          "props": {
+            "scene": "线框按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12765",
+          "componentKey": "45d13affe3f05e5b1cbdfe5edbdc60d42b9b6577",
+          "props": {
+            "scene": "线框按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6276",
+          "componentKey": "b3dace2cf685605c86c01e7bbc021e057660a7bb",
+          "props": {
+            "scene": "线框按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12786",
+          "componentKey": "094f92495c30b83a2f386b7be882c3b4156ccc14",
+          "props": {
+            "scene": "线框按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6375",
+          "componentKey": "58d3cd60ff5b6f1fddead732af27250a51ac8e5b",
+          "props": {
+            "scene": "线框按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12792",
+          "componentKey": "3567b56625b4052cbb27f3b6b8b3b2b7e9ac8395",
+          "props": {
+            "scene": "线框按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6407",
+          "componentKey": "b16a82eb4a600555c01693ae434b260a8c81e7a5",
+          "props": {
+            "scene": "线框按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12789",
+          "componentKey": "2e057758f1e15fecf3b009ec0460fe633d739493",
+          "props": {
+            "scene": "线框按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6278",
+          "componentKey": "4cadb22a7e321cd3754568aeb4e22d8132a0b603",
+          "props": {
+            "scene": "线框按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12813",
+          "componentKey": "d85e58606909c195167f8dcd4dcac89520860cc0",
+          "props": {
+            "scene": "线框按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6423",
+          "componentKey": "5e79ce836608a2e8cb9e1a575749bdbd8aa40233",
+          "props": {
+            "scene": "线框按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12819",
+          "componentKey": "b85285c20c429639632b5d0edaf194d60de241da",
+          "props": {
+            "scene": "线框按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6439",
+          "componentKey": "1acd1c0ce21d29139cc880cc579843324968d426",
+          "props": {
+            "scene": "线框按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12816",
+          "componentKey": "43e97d0cb9eff9d87c981144d9a760f36d8021ea",
+          "props": {
+            "scene": "线框按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6262",
+          "componentKey": "b5d9c09165c57f3857b9ce8896249a670b094cbb",
+          "props": {
+            "scene": "普通按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12705",
+          "componentKey": "30579fe9f61ce4015c494b689dd656cbe53a058a",
+          "props": {
+            "scene": "普通按钮",
+            "size": "44",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6294",
+          "componentKey": "cf28acb31dde26ba1a143606bc72d7c85acc3e79",
+          "props": {
+            "scene": "普通按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12708",
+          "componentKey": "13a5db38f7a820dab1477411e4bca373cdd994db",
+          "props": {
+            "scene": "普通按钮",
+            "size": "44",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6311",
+          "componentKey": "091dd6648ba79d20f635fddc54161ba0849a19ac",
+          "props": {
+            "scene": "普通按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12711",
+          "componentKey": "8891ae4b18bb5c6757105c650ae5063687965a5a",
+          "props": {
+            "scene": "普通按钮",
+            "size": "44",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6270",
+          "componentKey": "a370dc5d3aacf765a6f3fb32f7101a1c8b6e6642",
+          "props": {
+            "scene": "普通按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12768",
+          "componentKey": "5d4c5f4f01a854c8995b30b02126c824e9cbe22b",
+          "props": {
+            "scene": "普通按钮",
+            "size": "36",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6361",
+          "componentKey": "03444b7a4a7dfe19b2c600639bd42a10cde74fa1",
+          "props": {
+            "scene": "普通按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12771",
+          "componentKey": "3fcd6d675a69eb46997fbd94aa27cb3abae27b3e",
+          "props": {
+            "scene": "普通按钮",
+            "size": "36",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6329",
+          "componentKey": "c4ae1c5bdb0b3b51cf2e4b4e84338102cb1560bd",
+          "props": {
+            "scene": "普通按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12774",
+          "componentKey": "9c5f3a44d55347533aed27dde4894589b89747a5",
+          "props": {
+            "scene": "普通按钮",
+            "size": "36",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6284",
+          "componentKey": "bd52a72656ff1da73f93bea5eeb1d3c15a6eadb3",
+          "props": {
+            "scene": "普通按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12795",
+          "componentKey": "53a0b9aa3c3fedcbb879afc354c3e9307cedd66b",
+          "props": {
+            "scene": "普通按钮",
+            "size": "28",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6377",
+          "componentKey": "9ab81397bf7329bc9156332448d39571d501166b",
+          "props": {
+            "scene": "普通按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12801",
+          "componentKey": "388f8a48e927ec77ff9308987ec47662ffa0fb00",
+          "props": {
+            "scene": "普通按钮",
+            "size": "28",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6409",
+          "componentKey": "dbde8ff2665105ef4fac8744c61c538a74657888",
+          "props": {
+            "scene": "普通按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12798",
+          "componentKey": "b55abfe841a46e9d036485275b9d1034890641f5",
+          "props": {
+            "scene": "普通按钮",
+            "size": "28",
+            "state": "按下",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6286",
+          "componentKey": "57c7d4635716c6ccb7eb45b3142d68cf226a183f",
+          "props": {
+            "scene": "普通按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12822",
+          "componentKey": "e6a7e8cd92817a26fafcde596b1aa53e8746d2de",
+          "props": {
+            "scene": "普通按钮",
+            "size": "24",
+            "state": "正常",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6425",
+          "componentKey": "4ee8097a195ad67a3371438ac6ba98c4ee43e168",
+          "props": {
+            "scene": "普通按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12828",
+          "componentKey": "046f3f5b028087d78e51e4e691dc8dd8a2075aec",
+          "props": {
+            "scene": "普通按钮",
+            "size": "24",
+            "state": "禁用",
+            "rounded": true
+          }
+        },
+        {
+          "nodeId": "16:6441",
+          "componentKey": "aa3ba3b81bb37e5f6c274954ab244876850f19e3",
+          "props": {
+            "scene": "普通按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": false
+          }
+        },
+        {
+          "nodeId": "41:12825",
+          "componentKey": "d3d987ad1ebc361e1ce65e04ab662e5fadacffd9",
+          "props": {
+            "scene": "普通按钮",
+            "size": "24",
+            "state": "按下",
+            "rounded": true
+          }
+        }
+      ]
+    },
+    "Cell": {
+      "name": "Cell",
+      "label": "单元",
+      "module": "Cell",
+      "properties": {
+        "类型": "type",
+        "✍️ 标题文本#158:5": "title",
+        "右侧箭头#158:6": "showArrow",
+        "图标#158:7": "showIcon",
+        "描述#158:8": "showDescription",
+        "✍️ 描述文本#158:9": "description",
+        "右侧头像#158:15": "showRightAvatar"
+      },
+      "variants": [
+        {
+          "nodeId": "110:4964",
+          "componentKey": "bb5356e1303c237afabe65f3488db418db85ce52",
+          "props": {
+            "type": "基础用法"
+          }
+        },
+        {
+          "nodeId": "110:4970",
+          "componentKey": "559f04d58b77dc6282001d7788a5a59e3d235c09",
+          "props": {
+            "type": "列表头像"
+          }
+        },
+        {
+          "nodeId": "110:4977",
+          "componentKey": "ddce3517596aca7fe0973a3d9cc3b582251c2ac8",
+          "props": {
+            "type": "自定义详细信息"
+          }
+        },
+        {
+          "nodeId": "110:4982",
+          "componentKey": "05946c759c2af99faca3f255382ccc40303c081a",
+          "props": {
+            "type": "标题列表"
+          }
+        },
+        {
+          "nodeId": "110:4990",
+          "componentKey": "30505c3b1f42a20fc318fb969f76116bcd0fd0e8",
+          "props": {
+            "type": "多行内容"
+          }
+        }
+      ]
+    },
+    "CellGroup": {
+      "name": "CellGroup",
+      "label": "单元组",
+      "module": "Cell",
+      "properties": {
+        "Slot#110:20": "children / items"
+      },
+      "variants": [
+        {
+          "nodeId": "110:5314",
+          "componentKey": "0ff60822a72137d117aa4c1ffc7605e92dee50c4",
+          "props": {}
+        }
+      ]
+    },
+    "Countdown": {
+      "name": "Countdown",
+      "label": "倒计时",
+      "module": "Countdown",
+      "properties": {
+        "✍️ 计时文本#45:0": "durationSeconds (parse HH:MM:SS)",
+        "自定义样式": "customStyle",
+        "尺寸": "size"
+      },
+      "variants": [
+        {
+          "nodeId": "110:5680",
+          "componentKey": "dc99ab35baeb88ddc093eccddaf4aa77cf240671",
+          "props": {
+            "customStyle": false,
+            "size": "大"
+          }
+        },
+        {
+          "nodeId": "110:5775",
+          "componentKey": "8c67bae5532ecb0200ad158917b91cef61077e95",
+          "props": {
+            "customStyle": false,
+            "size": "中"
+          }
+        },
+        {
+          "nodeId": "110:5795",
+          "componentKey": "74a5952ea2c7d6c159061d5c3f7f705bd852a365",
+          "props": {
+            "customStyle": false,
+            "size": "小"
+          }
+        },
+        {
+          "nodeId": "110:5682",
+          "componentKey": "45544a5eea5f97c4a2a66f0dac0541e18788e2c2",
+          "props": {
+            "customStyle": true,
+            "size": "大"
+          }
+        },
+        {
+          "nodeId": "110:5777",
+          "componentKey": "65c61780575d33646684196bf5b5d85a69cc4311",
+          "props": {
+            "customStyle": true,
+            "size": "中"
+          }
+        },
+        {
+          "nodeId": "110:5786",
+          "componentKey": "71965323ab18004e9c6a7c25762aab39753c2201",
+          "props": {
+            "customStyle": true,
+            "size": "小"
+          }
+        }
+      ]
+    },
+    "DatePicker": {
+      "name": "DatePicker",
+      "label": "日期选择器",
+      "module": "DatePicker",
+      "properties": {
+        "格式": "format"
+      },
+      "variants": [
+        {
+          "nodeId": "131:1294",
+          "componentKey": "3d59af9a53618132221f1c37f270f5b2e179a9d6",
+          "props": {
+            "format": "完整时间"
+          }
+        },
+        {
+          "nodeId": "131:1300",
+          "componentKey": "9e96e4f36e7d6f3e8701e2084472a8e6350596de",
+          "props": {
+            "format": "年月日"
+          }
+        },
+        {
+          "nodeId": "131:1306",
+          "componentKey": "70f9cf2e66be5c6994b9dd1ab25852be0a0e11ad",
+          "props": {
+            "format": "月日"
+          }
+        },
+        {
+          "nodeId": "131:2144",
+          "componentKey": "b95ee54c0f4a4cde88409d6592f71c02d1fee4c4",
+          "props": {
+            "format": "日期多选"
+          }
+        },
+        {
+          "nodeId": "135:3180",
+          "componentKey": "4f78d7d4b3d9fccd33a64a869a5d195b5fae8af8",
+          "props": {
+            "format": "日期单选"
+          }
+        }
+      ]
+    },
+    "Dialog": {
+      "name": "Dialog",
+      "label": "对话框",
+      "module": "Dialog",
+      "properties": {
+        "有操作": "hasOperation",
+        "辅助文案#195:0": "showDescription"
+      },
+      "variants": [
+        {
+          "nodeId": "166:9607",
+          "componentKey": "933fd0306c4bb5e188fe3ce2a59912013e270f9f",
+          "props": {
+            "hasOperation": false
+          }
+        },
+        {
+          "nodeId": "166:9606",
+          "componentKey": "7dc5a4fea6db705fcca05677cec3acb855bbab97",
+          "props": {
+            "hasOperation": true,
+            "showDescription": true
+          }
+        }
+      ]
+    },
+    "Search": {
+      "name": "Search",
+      "label": "搜索",
+      "module": "Search",
+      "properties": {
+        "状态": "state",
+        "输入内容": "modelValue",
+        "占位文字": "placeholder"
+      },
+      "variants": [
+        {
+          "nodeId": "176:13651",
+          "componentKey": "b19b44753c2b119cb00203e908fd40a4875d2975",
+          "props": {
+            "state": "默认",
+            "modelValue": ""
+          }
+        },
+        {
+          "nodeId": "176:13650",
+          "componentKey": "4f6f529c8cf5c4816a260aa3beba821a2a503855",
+          "props": {
+            "state": "激活",
+            "modelValue": ""
+          }
+        },
+        {
+          "nodeId": "176:13649",
+          "componentKey": "e6c74d998f08d22969734f85ab143f1e9cc3fa64",
+          "props": {
+            "state": "输入",
+            "modelValue": "陈一鸣"
+          }
+        }
+      ]
+    },
+    "DropdownPanelItem": {
+      "name": "DropdownPanelItem",
+      "label": "筛选单元",
+      "module": "DropdownPanel",
+      "properties": {
+        "✍️ 菜单文本#97:0": "label",
+        "选中": "selected",
+        "小尺寸": "small"
+      },
+      "variants": [
+        {
+          "nodeId": "169:12857",
+          "componentKey": "cf491565d3b1bebf4f2b3d2b659dd12336c4a196",
+          "props": {
+            "small": false,
+            "selected": false,
+            "label": "label"
+          }
+        },
+        {
+          "nodeId": "169:12862",
+          "componentKey": "980cc6e9fba7dff8625750f0857ed33ebddfe578",
+          "props": {
+            "small": false,
+            "selected": true,
+            "label": "label"
+          }
+        },
+        {
+          "nodeId": "169:12888",
+          "componentKey": "887629c1f986ac7b7e4d29764039fa808bca84b6",
+          "props": {
+            "small": true,
+            "selected": false,
+            "label": "label"
+          }
+        },
+        {
+          "nodeId": "169:12893",
+          "componentKey": "a186193fc7c0cfdd93ed04ed2e96c877506b54ae",
+          "props": {
+            "small": true,
+            "selected": true,
+            "label": "label"
+          }
+        }
+      ]
+    },
+    "DropdownPanel": {
+      "name": "DropdownPanel",
+      "label": "下拉面板",
+      "module": "DropdownPanel",
+      "properties": {
+        "小尺寸": "small",
+        "对齐方式": "align",
+        "选择面板#170:91": "showPanel",
+        "Slot#170:94": "menus / trigger slot",
+        "插槽#170:97": "menus / trigger slot"
+      },
+      "variants": [
+        {
+          "nodeId": "170:13022",
+          "componentKey": "1aa9305e255125d6e583ecc0d95ef05820270891",
+          "props": {
+            "small": false,
+            "align": "居中",
+            "showPanel": true,
+            "activeKey": "2"
+          }
+        },
+        {
+          "nodeId": "170:13021",
+          "componentKey": "63964911656168440959171c463cf9478f3beaec",
+          "props": {
+            "small": true,
+            "align": "居中",
+            "showPanel": true,
+            "activeKey": "2"
+          }
+        },
+        {
+          "nodeId": "171:13214",
+          "componentKey": "ee30c71899c3613c7826530c9bca5c8b43b672a1",
+          "props": {
+            "small": false,
+            "align": "右对齐",
+            "showPanel": true,
+            "activeKey": "2"
+          }
+        },
+        {
+          "nodeId": "171:13209",
+          "componentKey": "16934e24f05cbd1bc36385c8489f025bc6fe95a5",
+          "props": {
+            "small": true,
+            "align": "右对齐",
+            "showPanel": true,
+            "activeKey": "2"
+          }
+        },
+        {
+          "nodeId": "171:13259",
+          "componentKey": "01bf5aede20a504e910388122a260dda35ee643d",
+          "props": {
+            "small": false,
+            "align": "左对齐",
+            "showPanel": true,
+            "activeKey": "2"
+          }
+        },
+        {
+          "nodeId": "171:13264",
+          "componentKey": "92c279f92cfdb001c72d8df65207bcc1fa4da7ae",
+          "props": {
+            "small": true,
+            "align": "左对齐",
+            "showPanel": true,
+            "activeKey": "2"
+          }
+        }
+      ]
+    },
+    "DropdownSheet": {
+      "name": "DropdownSheet",
+      "label": "下拉弹层",
+      "module": "DropdownSheet",
+      "properties": {
+        "多列": "multiColumn"
+      },
+      "variants": [
+        {
+          "nodeId": "169:12768",
+          "componentKey": "d25a6f6474f856c5e460201f5446015452d3341e",
+          "props": {
+            "multiColumn": true,
+            "options": [
+              {
+                "key": "1",
+                "label": "选项"
+              },
+              {
+                "key": "2",
+                "label": "选项"
+              },
+              {
+                "key": "3",
+                "label": "选项"
+              },
+              {
+                "key": "4",
+                "label": "选项"
+              },
+              {
+                "key": "5",
+                "label": "选项"
+              },
+              {
+                "key": "6",
+                "label": "选项"
+              }
+            ],
+            "modelValue": [
+              "2",
+              "3"
+            ]
+          }
+        },
+        {
+          "nodeId": "169:12767",
+          "componentKey": "6a96ee702b4ebeaa2cd5ee7a57f22c66a78f5854",
+          "props": {
+            "multiColumn": false,
+            "options": [
+              {
+                "key": "1",
+                "label": "Option content"
+              },
+              {
+                "key": "2",
+                "label": "Option content"
+              },
+              {
+                "key": "3",
+                "label": "Option content"
+              }
+            ],
+            "modelValue": "1"
+          }
+        }
+      ]
+    },
+    "Form": {
+      "name": "Form",
+      "label": "表单",
+      "module": "Form",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "159:5316",
+          "componentKey": "f3f03e3b3b5a77e89feaa1dce1453d7e6ac51096",
+          "props": {}
+        }
+      ]
+    },
+    "Icon": {
+      "name": "Icon",
+      "label": "图标",
+      "module": "Icon",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "14:672",
+          "componentKey": "e78b4f239dfd95ef1faa59024ff7c9a3bc942ce6",
+          "props": {
+            "name": "icon/线性/前箭头"
+          }
+        },
+        {
+          "nodeId": "14:671",
+          "componentKey": "48504595aa5f38fa287dc7c127c578361ff5c721",
+          "props": {
+            "name": "icon/线性/后箭头"
+          }
+        },
+        {
+          "nodeId": "14:679",
+          "componentKey": "a5ce5962b03f39216d119679962149a0b8dde73a",
+          "props": {
+            "name": "icon/线性/上箭头"
+          }
+        },
+        {
+          "nodeId": "14:686",
+          "componentKey": "bacba9dedbefbe24be4f0273d8b96cb8b3bfd2e0",
+          "props": {
+            "name": "icon/线性/下箭头"
+          }
+        },
+        {
+          "nodeId": "20:8498",
+          "componentKey": "fabcf083a85e1675295a0399184d8a95932cfbed",
+          "props": {
+            "name": "icon/线性/加"
+          }
+        },
+        {
+          "nodeId": "20:8527",
+          "componentKey": "34673c2ada99d4ee6f27c9348b2558adbd77d9dd",
+          "props": {
+            "name": "icon/线性/关闭"
+          }
+        },
+        {
+          "nodeId": "14:841",
+          "componentKey": "ba4a917bfd08f68844377ace7106e78573e252ee",
+          "props": {
+            "name": "icon/线性/数据看板"
+          }
+        },
+        {
+          "nodeId": "14:899",
+          "componentKey": "ffabdf59c38ff3b2baac6d5812d88fdd4fc32d1a",
+          "props": {
+            "name": "icon/线性/书"
+          }
+        },
+        {
+          "nodeId": "14:1541",
+          "componentKey": "bbbc23c5e4d460fddb4410fefc851fc7d46ed863",
+          "props": {
+            "name": "icon/线性/记录"
+          }
+        },
+        {
+          "nodeId": "14:1626",
+          "componentKey": "f2adf07c801ad611b85813f675a30b66b2568081",
+          "props": {
+            "name": "icon/线性/训练"
+          }
+        },
+        {
+          "nodeId": "14:1712",
+          "componentKey": "f443e1e358ebb1b09f0e0ad26441a1c5635a360d",
+          "props": {
+            "name": "icon/线性/评价"
+          }
+        },
+        {
+          "nodeId": "14:2202",
+          "componentKey": "cfa662a17700ae7150de18ffeeae70b5a2b7f82a",
+          "props": {
+            "name": "icon/多色/钱包-"
+          }
+        },
+        {
+          "nodeId": "14:2406",
+          "componentKey": "2a0bc7b7ba2ea0e4a8889348858bbc032d8a742a",
+          "props": {
+            "name": "icon/多色/词典-"
+          }
+        },
+        {
+          "nodeId": "14:2500",
+          "componentKey": "3fd27a998468f0823332e4a0c6e4276d87ac804c",
+          "props": {
+            "name": "icon/多色/成员-"
+          }
+        },
+        {
+          "nodeId": "14:2671",
+          "componentKey": "63ef8581c42e2a2373ed5f348bd557907f5aa737",
+          "props": {
+            "name": "icon/多色/请假-"
+          }
+        },
+        {
+          "nodeId": "14:1764",
+          "componentKey": "9c50d7553df2925e0c02f9f32c7d12cc65afc475",
+          "props": {
+            "name": "icon/线性/编辑"
+          }
+        },
+        {
+          "nodeId": "14:1816",
+          "componentKey": "2d7d9d44eb187f4ae633566e9d686acf50379292",
+          "props": {
+            "name": "icon/线性/智能"
+          }
+        },
+        {
+          "nodeId": "14:1892",
+          "componentKey": "76ad022334ce7e00154266202743ca56d2fc6dd9",
+          "props": {
+            "name": "icon/线性/设置"
+          }
+        },
+        {
+          "nodeId": "21:8895",
+          "componentKey": "9d6ea3e731a7060901bc689352fd5112932ad2c8",
+          "props": {
+            "name": "icon/多色/请假"
+          }
+        },
+        {
+          "nodeId": "21:8894",
+          "componentKey": "c8e50adda3948d7dff0913fb3b57495ae8c8743f",
+          "props": {
+            "name": "icon/多色/成员"
+          }
+        },
+        {
+          "nodeId": "21:8893",
+          "componentKey": "5015c9f6e092bf76ab354e7156c5eb12f039051a",
+          "props": {
+            "name": "icon/多色/词典"
+          }
+        },
+        {
+          "nodeId": "21:8892",
+          "componentKey": "8b82cadeb9a6c800de6e5531f815235fb4933ebe",
+          "props": {
+            "name": "icon/多色/钱包"
+          }
+        },
+        {
+          "nodeId": "26:61",
+          "componentKey": "2ace04467c89e1aa1cde206785af83427569e656",
+          "props": {
+            "name": "icon/线性/分享"
+          }
+        },
+        {
+          "nodeId": "26:96",
+          "componentKey": "811cfa221f4c7f52e5252ce7042d276eb9ab2b1b",
+          "props": {
+            "name": "icon/线性/分享-转发"
+          }
+        },
+        {
+          "nodeId": "29:36",
+          "componentKey": "02e4b78054f4bcfee031021c00a1a91eadb51dcc",
+          "props": {
+            "name": "icon/线性/评论"
+          }
+        },
+        {
+          "nodeId": "41:11952",
+          "componentKey": "b4500bb16ebd2ff5a45b1708846fb1d4764f083f",
+          "props": {
+            "name": "icon/线性/更多"
+          }
+        },
+        {
+          "nodeId": "43:83",
+          "componentKey": "46006d9dd60c6db8a5d6a13531c3bdda9b01ba00",
+          "props": {
+            "name": "icon/线性/学员"
+          }
+        },
+        {
+          "nodeId": "46:17939",
+          "componentKey": "2cf1c74decb8b8c8d596b50a67048486299e8f56",
+          "props": {
+            "name": "icon/线性/日历"
+          }
+        },
+        {
+          "nodeId": "48:18017",
+          "componentKey": "a1004e2afad2a959a8c30c43adc217d8b02ade41",
+          "props": {
+            "name": "icon/线性/我的"
+          }
+        }
+      ]
+    },
+    "Image": {
+      "name": "Image",
+      "label": "图片",
+      "module": "Image",
+      "properties": {
+        "componentSet": "state",
+        "加载中": "appearance"
+      },
+      "variants": [
+        {
+          "nodeId": "117:6119",
+          "componentKey": "d4b9828ef2d877b7dd4d2ff042c496200b415e2e",
+          "props": {
+            "state": "加载",
+            "appearance": "加载"
+          }
+        },
+        {
+          "nodeId": "117:6136",
+          "componentKey": "3cb59bcb3a6d9ded15fa611e383eedfd9ebbfca2",
+          "props": {
+            "state": "加载",
+            "appearance": "文本加载"
+          }
+        },
+        {
+          "nodeId": "117:6155",
+          "componentKey": "268d797a1b29b100d56e9ee6a6d7441017c2c764",
+          "props": {
+            "state": "加载",
+            "appearance": "加载占位"
+          }
+        },
+        {
+          "nodeId": "117:6350",
+          "componentKey": "16a51c48b693a58a354055ea1184f175f328b805",
+          "props": {
+            "state": "错误",
+            "appearance": "加载"
+          }
+        },
+        {
+          "nodeId": "117:6354",
+          "componentKey": "e48be32242f4ad4925562140f21040e74fadb27b",
+          "props": {
+            "state": "错误",
+            "appearance": "文本加载"
+          }
+        },
+        {
+          "nodeId": "117:6358",
+          "componentKey": "1d3d2d35359e6551324febbeb2cd12cd9a6a498c",
+          "props": {
+            "state": "错误",
+            "appearance": "加载占位"
+          }
+        }
+      ]
+    },
+    "Input": {
+      "name": "Input",
+      "label": "输入框",
+      "module": "Input",
+      "properties": {
+        "必填#154:16": "required",
+        "解释文案#154:23": "showExplanation",
+        "单位#154:30": "showUnit",
+        "文字限制#154:37": "showCount",
+        "限制字数#154:44": "limitCount",
+        "报错#159:51": "error",
+        "场景": "scene",
+        "状态": "state"
+      },
+      "variants": [
+        {
+          "nodeId": "154:4801",
+          "componentKey": "e25448967ea88799095d2a05c1ed81f62cffd444",
+          "props": {
+            "scene": "文本",
+            "state": "默认"
+          }
+        },
+        {
+          "nodeId": "154:4919",
+          "componentKey": "454c9b233ed6e6bdc903036c09c9e6477f208b24",
+          "props": {
+            "scene": "文本",
+            "state": "激活"
+          }
+        },
+        {
+          "nodeId": "154:5110",
+          "componentKey": "0a7cd9debbc11bdb7c3bab004092765d76262315",
+          "props": {
+            "scene": "文本",
+            "state": "回显"
+          }
+        },
+        {
+          "nodeId": "190:456",
+          "componentKey": "af5644d22659c16729b700eed968b9277e6ca4cf",
+          "props": {
+            "scene": "文本",
+            "state": "禁用"
+          }
+        },
+        {
+          "nodeId": "154:4800",
+          "componentKey": "3b94aef4ed1dee4913cc95d41afd45266d690ba0",
+          "props": {
+            "scene": "选择",
+            "state": "默认"
+          }
+        },
+        {
+          "nodeId": "154:4928",
+          "componentKey": "773fbeaeadd55cbc8fb6d0ea3574ddc4b1f1cc83",
+          "props": {
+            "scene": "选择",
+            "state": "激活"
+          }
+        },
+        {
+          "nodeId": "154:5119",
+          "componentKey": "434116d30b67e5c19686d260ac103666e45616e0",
+          "props": {
+            "scene": "选择",
+            "state": "回显"
+          }
+        },
+        {
+          "nodeId": "190:465",
+          "componentKey": "dec8af5d1a729f84ddcc6f5806ec2dfeef6e0bb7",
+          "props": {
+            "scene": "选择",
+            "state": "禁用"
+          }
+        },
+        {
+          "nodeId": "154:4799",
+          "componentKey": "a2c63dcc685ee73279033cc3cfb3b6e668767b17",
+          "props": {
+            "scene": "日期",
+            "state": "默认"
+          }
+        },
+        {
+          "nodeId": "154:4936",
+          "componentKey": "0da697f736937e1838de01aad01cbb81df8aa071",
+          "props": {
+            "scene": "日期",
+            "state": "激活"
+          }
+        },
+        {
+          "nodeId": "154:5127",
+          "componentKey": "65a50ce8a5f8bf6566bc314016a0f431389f0ff3",
+          "props": {
+            "scene": "日期",
+            "state": "回显"
+          }
+        },
+        {
+          "nodeId": "190:473",
+          "componentKey": "83d99c00cfbed078af67e23a2bcb5abe5027d251",
+          "props": {
+            "scene": "日期",
+            "state": "禁用"
+          }
+        },
+        {
+          "nodeId": "154:4798",
+          "componentKey": "486c1b8ee02c28976fb2cf360f1b7cb870b90c24",
+          "props": {
+            "scene": "选项标签",
+            "state": "默认"
+          }
+        },
+        {
+          "nodeId": "154:4944",
+          "componentKey": "9b753b199a5b51f7db3c5afa05c7d1de8f40a6c5",
+          "props": {
+            "scene": "选项标签",
+            "state": "激活"
+          }
+        },
+        {
+          "nodeId": "154:5135",
+          "componentKey": "978c8c28103327d877a1aa4798ea92344ef34174",
+          "props": {
+            "scene": "选项标签",
+            "state": "回显"
+          }
+        },
+        {
+          "nodeId": "190:481",
+          "componentKey": "a65adba2129c0b3c0648a046abba65ab128eccf8",
+          "props": {
+            "scene": "选项标签",
+            "state": "禁用"
+          }
+        },
+        {
+          "nodeId": "154:4797",
+          "componentKey": "c6f70761d35f13dfc6b8bd03075f806ebdf703a7",
+          "props": {
+            "scene": "图片",
+            "state": "默认"
+          }
+        },
+        {
+          "nodeId": "154:4950",
+          "componentKey": "1dc74cb736480ab4d52c6623199df9718b2e7682",
+          "props": {
+            "scene": "图片",
+            "state": "激活"
+          }
+        },
+        {
+          "nodeId": "154:5141",
+          "componentKey": "5e299af991af15cdba46b5b108a9eab035bffb87",
+          "props": {
+            "scene": "图片",
+            "state": "回显"
+          }
+        },
+        {
+          "nodeId": "190:487",
+          "componentKey": "ed0dc9e334ff6842ec9642ed6afa67d7d7b19556",
+          "props": {
+            "scene": "图片",
+            "state": "禁用"
+          }
+        },
+        {
+          "nodeId": "154:4796",
+          "componentKey": "29948fe4f79b1a52c3d2f2b245f5e03d01289f03",
+          "props": {
+            "scene": "文本域",
+            "state": "默认"
+          }
+        },
+        {
+          "nodeId": "154:4957",
+          "componentKey": "d8634bc81238231d995618cd00f2c846b5478851",
+          "props": {
+            "scene": "文本域",
+            "state": "激活"
+          }
+        },
+        {
+          "nodeId": "154:5148",
+          "componentKey": "9e8a855d806fecd53da2822b00dfca75514c5b42",
+          "props": {
+            "scene": "文本域",
+            "state": "回显"
+          }
+        },
+        {
+          "nodeId": "190:494",
+          "componentKey": "8ee45920d65f6b9a15cd096be25a02f195e68470",
+          "props": {
+            "scene": "文本域",
+            "state": "禁用"
+          }
+        }
+      ]
+    },
+    "Navigation": {
+      "name": "Navigation",
+      "label": "导航",
+      "module": "Navigation",
+      "properties": {
+        "选项卡": "mode",
+        "左侧#104:6": "showBack",
+        "右侧#104:12": "showRightAction",
+        "右侧 / 样式（101:2873）": "rightStyle",
+        "组件实例（icon 样式）": "rightAction"
+      },
+      "variants": [
+        {
+          "nodeId": "101:2920",
+          "componentKey": "5e13f3ed43581060d9a37551b90ecf8bba2f57b0",
+          "props": {
+            "mode": "标题"
+          }
+        },
+        {
+          "nodeId": "101:2919",
+          "componentKey": "50255da45e9f27ad1e047b837dc8cf1488da5487",
+          "props": {
+            "mode": "选项卡"
+          }
+        }
+      ]
+    },
+    "NoticeBar": {
+      "name": "NoticeBar",
+      "label": "通知栏",
+      "module": "NoticeBar",
+      "properties": {
+        "状态": "state",
+        "点击更多": "more",
+        "标题": "hasTitle",
+        "显示图标#45:3": "showIcon",
+        "可关闭#45:6": "closable"
+      },
+      "variants": [
+        {
+          "nodeId": "118:6538",
+          "componentKey": "b403da8fd78434901f049c33c4976750eaae4573",
+          "props": {
+            "state": "成功",
+            "more": false,
+            "hasTitle": false
+          }
+        },
+        {
+          "nodeId": "118:7698",
+          "componentKey": "6422f33b9323251e290ca8f555d19cbb04203a96",
+          "props": {
+            "state": "成功",
+            "more": false,
+            "hasTitle": true
+          }
+        },
+        {
+          "nodeId": "118:6542",
+          "componentKey": "6b3e43aeaddd32c52f147a822fb4e256296512e9",
+          "props": {
+            "state": "成功",
+            "more": true,
+            "hasTitle": false
+          }
+        },
+        {
+          "nodeId": "118:7704",
+          "componentKey": "fe39b471544f9b3b1880378130431e357485b4ca",
+          "props": {
+            "state": "成功",
+            "more": true,
+            "hasTitle": true
+          }
+        },
+        {
+          "nodeId": "118:6931",
+          "componentKey": "f260b17bb419ac0d86bc08ebb808ebd26c462d83",
+          "props": {
+            "state": "错误",
+            "more": false,
+            "hasTitle": false
+          }
+        },
+        {
+          "nodeId": "118:7710",
+          "componentKey": "7f82d364cd405f8bd20af9d526ff513b06f0eeef",
+          "props": {
+            "state": "错误",
+            "more": false,
+            "hasTitle": true
+          }
+        },
+        {
+          "nodeId": "118:6925",
+          "componentKey": "4cb9b059c21a83f38be0ca7b92b52177b792bf4d",
+          "props": {
+            "state": "错误",
+            "more": true,
+            "hasTitle": false
+          }
+        },
+        {
+          "nodeId": "118:7716",
+          "componentKey": "f17024c83e528808bb4c791fad2eccb54c6030db",
+          "props": {
+            "state": "错误",
+            "more": true,
+            "hasTitle": true
+          }
+        },
+        {
+          "nodeId": "118:6993",
+          "componentKey": "51c39a58304452ebded5f02a61ffc4d2e82b5639",
+          "props": {
+            "state": "提醒",
+            "more": false,
+            "hasTitle": false
+          }
+        },
+        {
+          "nodeId": "118:7722",
+          "componentKey": "8cd4f2a804ecb9324316226db0fbf6672548177e",
+          "props": {
+            "state": "提醒",
+            "more": false,
+            "hasTitle": true
+          }
+        },
+        {
+          "nodeId": "118:6987",
+          "componentKey": "50a86d3ba5b461ccb8ee69c9245b2dc072488236",
+          "props": {
+            "state": "提醒",
+            "more": true,
+            "hasTitle": false
+          }
+        },
+        {
+          "nodeId": "118:7728",
+          "componentKey": "4e7847931b5423a3dcaa1a0db1600ecd7c56c69e",
+          "props": {
+            "state": "提醒",
+            "more": true,
+            "hasTitle": true
+          }
+        }
+      ]
+    },
+    "OptionTagUnit": {
+      "name": "OptionTagUnit",
+      "label": "选项单元",
+      "module": "OptionTag",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "149:3684",
+          "componentKey": "d91684590f96864a1f1f3932945ed95a75f00194",
+          "props": {
+            "mode": "选项单元",
+            "state": "默认",
+            "small": false
+          }
+        },
+        {
+          "nodeId": "166:6105",
+          "componentKey": "65a85a203cd3c1bed1d2cc583cf712082486122b",
+          "props": {
+            "mode": "选项单元",
+            "state": "禁用",
+            "small": false
+          }
+        },
+        {
+          "nodeId": "149:3683",
+          "componentKey": "97c06bba71dcfe7a514c5d699e1a833bb46efc4d",
+          "props": {
+            "mode": "选项单元",
+            "state": "选中",
+            "small": false
+          }
+        },
+        {
+          "nodeId": "166:6107",
+          "componentKey": "1c186ca399517e779dc28ba366ba4b935d0b60cb",
+          "props": {
+            "mode": "选项单元",
+            "state": "默认",
+            "small": true
+          }
+        },
+        {
+          "nodeId": "166:6109",
+          "componentKey": "c188b513132aa8f25ade41a94497c6c6184caf81",
+          "props": {
+            "mode": "选项单元",
+            "state": "禁用",
+            "small": true
+          }
+        },
+        {
+          "nodeId": "166:6111",
+          "componentKey": "c1b53ca4638effb6620e05fcbc2c1b7fb70a958f",
+          "props": {
+            "mode": "选项单元",
+            "state": "选中",
+            "small": true
+          }
+        }
+      ]
+    },
+    "OptionTagGroup": {
+      "name": "OptionTagGroup",
+      "label": "选项标签组合",
+      "module": "OptionTag",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "149:4277",
+          "componentKey": "3e911d1c52d0d28cc7e0e5dd0e4988c29ae2d1e7",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": false,
+            "small": false
+          }
+        },
+        {
+          "nodeId": "149:4276",
+          "componentKey": "bdb9a7c9297e79c1c85fe4496d2c7df306f03fbf",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": true,
+            "small": false
+          }
+        },
+        {
+          "nodeId": "166:6113",
+          "componentKey": "80e4c2b10ff35cb90222ac44d0ccc706c056d55d",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": false,
+            "small": true
+          }
+        },
+        {
+          "nodeId": "166:6117",
+          "componentKey": "b430a8d9b2ffa60c02bf79faa66d8c70b008eea2",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": true,
+            "small": true
+          }
+        }
+      ]
+    },
+    "OptionTag": {
+      "name": "OptionTag",
+      "label": "选项标签",
+      "module": "OptionTag",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "149:3684",
+          "componentKey": "d91684590f96864a1f1f3932945ed95a75f00194",
+          "props": {
+            "mode": "选项单元",
+            "state": "默认",
+            "small": false
+          }
+        },
+        {
+          "nodeId": "166:6105",
+          "componentKey": "65a85a203cd3c1bed1d2cc583cf712082486122b",
+          "props": {
+            "mode": "选项单元",
+            "state": "禁用",
+            "small": false
+          }
+        },
+        {
+          "nodeId": "149:3683",
+          "componentKey": "97c06bba71dcfe7a514c5d699e1a833bb46efc4d",
+          "props": {
+            "mode": "选项单元",
+            "state": "选中",
+            "small": false
+          }
+        },
+        {
+          "nodeId": "166:6107",
+          "componentKey": "1c186ca399517e779dc28ba366ba4b935d0b60cb",
+          "props": {
+            "mode": "选项单元",
+            "state": "默认",
+            "small": true
+          }
+        },
+        {
+          "nodeId": "166:6109",
+          "componentKey": "c188b513132aa8f25ade41a94497c6c6184caf81",
+          "props": {
+            "mode": "选项单元",
+            "state": "禁用",
+            "small": true
+          }
+        },
+        {
+          "nodeId": "166:6111",
+          "componentKey": "c1b53ca4638effb6620e05fcbc2c1b7fb70a958f",
+          "props": {
+            "mode": "选项单元",
+            "state": "选中",
+            "small": true
+          }
+        },
+        {
+          "nodeId": "149:4277",
+          "componentKey": "3e911d1c52d0d28cc7e0e5dd0e4988c29ae2d1e7",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": false,
+            "small": false
+          }
+        },
+        {
+          "nodeId": "149:4276",
+          "componentKey": "bdb9a7c9297e79c1c85fe4496d2c7df306f03fbf",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": true,
+            "small": false
+          }
+        },
+        {
+          "nodeId": "166:6113",
+          "componentKey": "80e4c2b10ff35cb90222ac44d0ccc706c056d55d",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": false,
+            "small": true
+          }
+        },
+        {
+          "nodeId": "166:6117",
+          "componentKey": "b430a8d9b2ffa60c02bf79faa66d8c70b008eea2",
+          "props": {
+            "mode": "选项标签组合",
+            "vertical": true,
+            "small": true
+          }
+        }
+      ]
+    },
+    "SelectionUnit": {
+      "name": "SelectionUnit",
+      "label": "选择单元",
+      "module": "Selection",
+      "properties": {
+        "场景": "scene",
+        "选中": "checked",
+        "禁用": "disabled"
+      },
+      "variants": [
+        {
+          "nodeId": "118:8040",
+          "componentKey": "bc2e82be36e7d31bfbbde255264a8de1e7bab49c",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8042",
+          "componentKey": "027c28ed7454d504c210f272333726d20f7db37d",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8044",
+          "componentKey": "992d860a0b4fc6edb458112f71951453b77d66f8",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8046",
+          "componentKey": "63e5966873d73d08e10609aaef0c7461b208304c",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8054",
+          "componentKey": "92c6f025783f7adc3c079e4bb5a6d15e5aabaa09",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8057",
+          "componentKey": "1eeae950575f375629029f6640206df0a72957c5",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8048",
+          "componentKey": "b5510650b95675357d2fbe7b6a68d64b3a6c1af4",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8051",
+          "componentKey": "ab1fe1d962263913552f2a34ef53de00e3eefa4e",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8060",
+          "componentKey": "fccf3cd88299a10d2dff5dcc16767ae3f31bc174",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8063",
+          "componentKey": "33b5d75a00b2f7357e2ecee3d74c5a64c76a89ec",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8066",
+          "componentKey": "34e8c3de457990461d3db10e67e414e224c663ed",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8069",
+          "componentKey": "6bd07cd5e433830a90e6c5324fa26535c8e0e185",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": true
+          }
+        }
+      ]
+    },
+    "SelectionBox": {
+      "name": "SelectionBox",
+      "label": "选择盒子",
+      "module": "Selection",
+      "properties": {
+        "场景": "scene",
+        "选中": "checked",
+        "禁用": "disabled",
+        "✍️ 复选框文本#48:0": "label",
+        "显示标签#48:4": "showLabel"
+      },
+      "variants": [
+        {
+          "nodeId": "118:8073",
+          "componentKey": "231987900815f2d0322570dc38adbd9b799bad89",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:104",
+          "componentKey": "876e541b8f4630484eb782a7b0532e3ed9eb630b",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:122",
+          "componentKey": "30ddf42f0d2776e7377442b6fb1a39d6971bf751",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8076",
+          "componentKey": "6d06dba8b40bcd9aa50e7024959e85b11fff6386",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:107",
+          "componentKey": "69dfe37e9d8979efab1557d17696bad535e3d7ee",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:125",
+          "componentKey": "8f0904e693c2d6af162df7b72bb1b00bf94e7401",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8079",
+          "componentKey": "2eedf194d52d51a2e9e8c3205a043fee0f2296cb",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:110",
+          "componentKey": "c33c5c0627aa93984f3f9b953224f97e5ac8e1c6",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:128",
+          "componentKey": "72a2965757f4c2ce01e83f6b17acb55a229ca51d",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8082",
+          "componentKey": "e18885c998b37174182cb2daada19fc2ca1beed9",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:113",
+          "componentKey": "dcf658e144bc41927817487935b96c642012bfd8",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:131",
+          "componentKey": "8a9013beb7fdbf471997ad32a604be0ff59b64c8",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": true
+          }
+        }
+      ]
+    },
+    "SelectionGroup": {
+      "name": "SelectionGroup",
+      "label": "选择组合",
+      "module": "Selection",
+      "properties": {
+        "场景": "scene",
+        "竖向排列": "vertical",
+        "Slot#129:0": "options",
+        "插槽#129:3": "options"
+      },
+      "variants": [
+        {
+          "nodeId": "118:8199",
+          "componentKey": "72263e581d623838a8dc5876a9ac8bcb60b8cbca",
+          "props": {
+            "scene": "多选",
+            "vertical": false
+          }
+        },
+        {
+          "nodeId": "129:180",
+          "componentKey": "bdf517d9deef7312e5bbd356d1b4cc1c5c6bc554",
+          "props": {
+            "scene": "单选",
+            "vertical": false
+          }
+        },
+        {
+          "nodeId": "129:206",
+          "componentKey": "9c0b762afede57e47ae05828bedbb6eeae33f260",
+          "props": {
+            "scene": "单icon",
+            "vertical": false
+          }
+        },
+        {
+          "nodeId": "118:8198",
+          "componentKey": "bd933422a831a4c7f7b4275b1181badb672195bf",
+          "props": {
+            "scene": "多选",
+            "vertical": true
+          }
+        },
+        {
+          "nodeId": "129:184",
+          "componentKey": "fb012310749a28dccf31ea690b49960b0a29d3cf",
+          "props": {
+            "scene": "单选",
+            "vertical": true
+          }
+        },
+        {
+          "nodeId": "129:202",
+          "componentKey": "6416a55a32b41e2d780d8a40d81b7dcd5b7572ee",
+          "props": {
+            "scene": "单icon",
+            "vertical": true
+          }
+        }
+      ]
+    },
+    "SelectionList": {
+      "name": "SelectionList",
+      "label": "选择列",
+      "module": "Selection",
+      "properties": {
+        "单选": {
+          "property": "scene",
+          "values": {
+            "false": "多选",
+            "true": "单选",
+            "单icon": "单icon"
+          }
+        },
+        "Slot#154:14": "options"
+      },
+      "variants": [
+        {
+          "nodeId": "129:997",
+          "componentKey": "09cf90fa6b35369acf5674ef2f162a0e86932d7e",
+          "props": {
+            "scene": "多选"
+          }
+        },
+        {
+          "nodeId": "154:4649",
+          "componentKey": "7b7c34ce911dea0580ff0f0440bca670a04f902b",
+          "props": {
+            "scene": "单选"
+          }
+        },
+        {
+          "nodeId": "154:4691",
+          "componentKey": "d652ad388e63bff2f43dd043da8920256ce25316",
+          "props": {
+            "scene": "单icon"
+          }
+        }
+      ]
+    },
+    "Selection": {
+      "name": "Selection",
+      "label": "选择框",
+      "module": "Selection",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "118:8040",
+          "componentKey": "bc2e82be36e7d31bfbbde255264a8de1e7bab49c",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8042",
+          "componentKey": "027c28ed7454d504c210f272333726d20f7db37d",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8044",
+          "componentKey": "992d860a0b4fc6edb458112f71951453b77d66f8",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8046",
+          "componentKey": "63e5966873d73d08e10609aaef0c7461b208304c",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8054",
+          "componentKey": "92c6f025783f7adc3c079e4bb5a6d15e5aabaa09",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8057",
+          "componentKey": "1eeae950575f375629029f6640206df0a72957c5",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8048",
+          "componentKey": "b5510650b95675357d2fbe7b6a68d64b3a6c1af4",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8051",
+          "componentKey": "ab1fe1d962263913552f2a34ef53de00e3eefa4e",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8060",
+          "componentKey": "fccf3cd88299a10d2dff5dcc16767ae3f31bc174",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8063",
+          "componentKey": "33b5d75a00b2f7357e2ecee3d74c5a64c76a89ec",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8066",
+          "componentKey": "34e8c3de457990461d3db10e67e414e224c663ed",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8069",
+          "componentKey": "6bd07cd5e433830a90e6c5324fa26535c8e0e185",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8073",
+          "componentKey": "231987900815f2d0322570dc38adbd9b799bad89",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:104",
+          "componentKey": "876e541b8f4630484eb782a7b0532e3ed9eb630b",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:122",
+          "componentKey": "30ddf42f0d2776e7377442b6fb1a39d6971bf751",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8076",
+          "componentKey": "6d06dba8b40bcd9aa50e7024959e85b11fff6386",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:107",
+          "componentKey": "69dfe37e9d8979efab1557d17696bad535e3d7ee",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "129:125",
+          "componentKey": "8f0904e693c2d6af162df7b72bb1b00bf94e7401",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": false
+          }
+        },
+        {
+          "nodeId": "118:8079",
+          "componentKey": "2eedf194d52d51a2e9e8c3205a043fee0f2296cb",
+          "props": {
+            "scene": "多选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:110",
+          "componentKey": "c33c5c0627aa93984f3f9b953224f97e5ac8e1c6",
+          "props": {
+            "scene": "单选",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:128",
+          "componentKey": "72a2965757f4c2ce01e83f6b17acb55a229ca51d",
+          "props": {
+            "scene": "单icon",
+            "checked": true,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8082",
+          "componentKey": "e18885c998b37174182cb2daada19fc2ca1beed9",
+          "props": {
+            "scene": "多选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:113",
+          "componentKey": "dcf658e144bc41927817487935b96c642012bfd8",
+          "props": {
+            "scene": "单选",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "129:131",
+          "componentKey": "8a9013beb7fdbf471997ad32a604be0ff59b64c8",
+          "props": {
+            "scene": "单icon",
+            "checked": false,
+            "disabled": true
+          }
+        },
+        {
+          "nodeId": "118:8199",
+          "componentKey": "72263e581d623838a8dc5876a9ac8bcb60b8cbca",
+          "props": {
+            "scene": "多选",
+            "vertical": false
+          }
+        },
+        {
+          "nodeId": "129:180",
+          "componentKey": "bdf517d9deef7312e5bbd356d1b4cc1c5c6bc554",
+          "props": {
+            "scene": "单选",
+            "vertical": false
+          }
+        },
+        {
+          "nodeId": "129:206",
+          "componentKey": "9c0b762afede57e47ae05828bedbb6eeae33f260",
+          "props": {
+            "scene": "单icon",
+            "vertical": false
+          }
+        },
+        {
+          "nodeId": "118:8198",
+          "componentKey": "bd933422a831a4c7f7b4275b1181badb672195bf",
+          "props": {
+            "scene": "多选",
+            "vertical": true
+          }
+        },
+        {
+          "nodeId": "129:184",
+          "componentKey": "fb012310749a28dccf31ea690b49960b0a29d3cf",
+          "props": {
+            "scene": "单选",
+            "vertical": true
+          }
+        },
+        {
+          "nodeId": "129:202",
+          "componentKey": "6416a55a32b41e2d780d8a40d81b7dcd5b7572ee",
+          "props": {
+            "scene": "单icon",
+            "vertical": true
+          }
+        },
+        {
+          "nodeId": "129:997",
+          "componentKey": "09cf90fa6b35369acf5674ef2f162a0e86932d7e",
+          "props": {
+            "scene": "多选"
+          }
+        },
+        {
+          "nodeId": "154:4649",
+          "componentKey": "7b7c34ce911dea0580ff0f0440bca670a04f902b",
+          "props": {
+            "scene": "单选"
+          }
+        },
+        {
+          "nodeId": "154:4691",
+          "componentKey": "d652ad388e63bff2f43dd043da8920256ce25316",
+          "props": {
+            "scene": "单icon"
+          }
+        }
+      ]
+    },
+    "SelectionSheet": {
+      "name": "SelectionSheet",
+      "label": "选择弹层",
+      "module": "SelectionSheet",
+      "properties": {
+        "多选": "multiple"
+      },
+      "variants": [
+        {
+          "nodeId": "166:6955",
+          "componentKey": "04fa03fd3604f713a1e7f17314a5b085f6363a94",
+          "props": {
+            "multiple": true
+          }
+        },
+        {
+          "nodeId": "166:6954",
+          "componentKey": "6effc48bcc572f62daebfc2ff9cd35d2bb0f737e",
+          "props": {
+            "multiple": false
+          }
+        }
+      ]
+    },
+    "StepIcon": {
+      "name": "StepIcon",
+      "label": "步骤图标",
+      "module": "Steps",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "166:9938",
+          "componentKey": "adbfc2a1a8baf423a3f18491ca76500924756afe",
+          "props": {
+            "status": "完成"
+          }
+        },
+        {
+          "nodeId": "166:9940",
+          "componentKey": "37e39fc42950320bd9cc6fb3f2f21061594c9173",
+          "props": {
+            "status": "进行中"
+          }
+        },
+        {
+          "nodeId": "166:9942",
+          "componentKey": "28fa5340e0686ac44105d940f00274ab4ce4c4b1",
+          "props": {
+            "status": "等待"
+          }
+        },
+        {
+          "nodeId": "166:9944",
+          "componentKey": "659b8e2bba8bb754a7295596c372693306287ee4",
+          "props": {
+            "status": "错误"
+          }
+        }
+      ]
+    },
+    "StepItem": {
+      "name": "StepItem",
+      "label": "步骤单元",
+      "module": "Steps",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "166:9947",
+          "componentKey": "b202ca57f56e82092a76ad614d3933ffe0f3103a",
+          "props": {
+            "direction": "水平",
+            "status": "完成",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:9957",
+          "componentKey": "1c32517d193faeab17932a7fa1c3794e0f5848ba",
+          "props": {
+            "direction": "水平",
+            "status": "完成",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:9968",
+          "componentKey": "d4bbe85a7441633c03ccc9ec1084ec8da56ab595",
+          "props": {
+            "direction": "水平",
+            "status": "进行中",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:9978",
+          "componentKey": "e7b93e6fc6e381781a0cd3a02e2fda18fbb2e304",
+          "props": {
+            "direction": "水平",
+            "status": "进行中",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:9989",
+          "componentKey": "fa38f4a5fb21ed39c4d597be5e2a4520c7cd00f1",
+          "props": {
+            "direction": "水平",
+            "status": "等待",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:9999",
+          "componentKey": "c47f26f886967909d9c54ed91f4d2ba880a2c4a3",
+          "props": {
+            "direction": "水平",
+            "status": "等待",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:10010",
+          "componentKey": "9ea37b69f1af95906eb37acc27d05900e5f5c22d",
+          "props": {
+            "direction": "水平",
+            "status": "错误",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:10020",
+          "componentKey": "d639b7c42e44b7ba98f6de95dbed8f8e30afabbb",
+          "props": {
+            "direction": "水平",
+            "status": "错误",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:10031",
+          "componentKey": "b27dd95f842047861e0fb8957f28a590ae9b4a66",
+          "props": {
+            "direction": "垂直",
+            "status": "完成",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:10038",
+          "componentKey": "7bb883e887d547c36d3fa2d6cccf40bb25349204",
+          "props": {
+            "direction": "垂直",
+            "status": "完成",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:10046",
+          "componentKey": "54b5e72b1853f9e5d9cb68f1dd8a1a2f5dbee6d0",
+          "props": {
+            "direction": "垂直",
+            "status": "进行中",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:10053",
+          "componentKey": "e21a6b15338dc49a3f4193059e650fd0ee5a01b9",
+          "props": {
+            "direction": "垂直",
+            "status": "进行中",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:10061",
+          "componentKey": "9a27dc2f2e6681965e77fdcebd4bc53bab73bb2d",
+          "props": {
+            "direction": "垂直",
+            "status": "等待",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:10068",
+          "componentKey": "7f89d548214c2a9347f129c576f1538b117c4abe",
+          "props": {
+            "direction": "垂直",
+            "status": "等待",
+            "customIcon": true
+          }
+        },
+        {
+          "nodeId": "166:10076",
+          "componentKey": "614d931a6ae7e8b9d4aa64cbec36bbbb3550190a",
+          "props": {
+            "direction": "垂直",
+            "status": "错误",
+            "customIcon": false
+          }
+        },
+        {
+          "nodeId": "166:10083",
+          "componentKey": "4007fbdb7f8ebdf53e11b076e7de15c76f84ee82",
+          "props": {
+            "direction": "垂直",
+            "status": "错误",
+            "customIcon": true
+          }
+        }
+      ]
+    },
+    "StepMiniItem": {
+      "name": "StepMiniItem",
+      "label": "迷你步骤",
+      "module": "Steps",
+      "properties": {},
+      "variants": [
+        {
+          "nodeId": "166:10092",
+          "componentKey": "41d6e859067a9087f58d75257e01fb3dcaa4fcdb",
+          "props": {
+            "direction": "水平",
+            "status": "完成"
+          }
+        },
+        {
+          "nodeId": "166:10100",
+          "componentKey": "a00c2337a327103882b1c5216eb755237bda20a6",
+          "props": {
+            "direction": "水平",
+            "status": "进行中"
+          }
+        },
+        {
+          "nodeId": "166:10108",
+          "componentKey": "8e2a0206ef9b6112f286990d05aa9ae67eed0146",
+          "props": {
+            "direction": "水平",
+            "status": "错误"
+          }
+        },
+        {
+          "nodeId": "166:10116",
+          "componentKey": "be1e7abdbef3235a389ecce6a50cc635e67e265d",
+          "props": {
+            "direction": "水平",
+            "status": "等待"
+          }
+        },
+        {
+          "nodeId": "166:10124",
+          "componentKey": "ce34a923d5bd01601c48c0debc080bb740165ff5",
+          "props": {
+            "direction": "垂直",
+            "status": "完成"
+          }
+        },
+        {
+          "nodeId": "166:10132",
+          "componentKey": "1b091d3b84eb4bef9b3f24d86507136c78137268",
+          "props": {
+            "direction": "垂直",
+            "status": "进行中"
+          }
+        },
+        {
+          "nodeId": "166:10140",
+          "componentKey": "18a5778dc811d9b593166f9a627073675090360d",
+          "props": {
+            "direction": "垂直",
+            "status": "等待"
+          }
+        },
+        {
+          "nodeId": "166:10148",
+          "componentKey": "32a6d3afb78e407db58262eca1d45cc5b259875b",
+          "props": {
+            "direction": "垂直",
+            "status": "错误"
+          }
+        }
+      ]
+    },
+    "Steps": {
+      "name": "Steps",
+      "label": "步骤条",
+      "module": "Steps",
+      "properties": {
+        "布局": "direction",
+        "数量": "stepCount",
+        "迷你版": "mini",
+        "标题文本": "showTitle",
+        "描述文本": "showDescription"
+      },
+      "variants": [
+        {
+          "nodeId": "166:10157",
+          "componentKey": "491d5cf0f706421e369b351477bf336182879aa0",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10162",
+          "componentKey": "0f92f25455b6402b2b38d3b7e5a1bfd8f9ee1c6b",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10167",
+          "componentKey": "2698119deab0777759a289a390a5d5d99e6e2133",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10172",
+          "componentKey": "1105fa7341964f3ac7c007ae8c1ea26e288db377",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10177",
+          "componentKey": "e5bc8f8801d5e3876dcd2e57cd79354cdb77bf74",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10182",
+          "componentKey": "e09f18a5b773d63adf1070d5881c97de78e69462",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10187",
+          "componentKey": "cb4963adaa2304467ae50c29b4c1b0deb364c80c",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10192",
+          "componentKey": "b642cf57af9c8758c07dbf5f50e4e71b7479a0eb",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10197",
+          "componentKey": "4f9da515612693bb3275c946ec50fa444927cf32",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10203",
+          "componentKey": "19744a5a2b1f6fe09ec5c0eda08b7ea151e3db45",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10209",
+          "componentKey": "b5274a2cd80ba58ae9d2326c0c6ad36948174750",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10215",
+          "componentKey": "95982d2beb57558b35954ec47c425ca8407a7c97",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10221",
+          "componentKey": "0312732c37e93054d03eb5e58563579bd031dbec",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10227",
+          "componentKey": "194fd1ed0a2aef35ba3db28d97b9517dc5ec87a5",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10233",
+          "componentKey": "b42cee9f20e0407b8e871a751d5228a56a4904c3",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10239",
+          "componentKey": "c8e58f035db414f1df0785879cd25692cd2c8ad7",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10245",
+          "componentKey": "25e6b8fc189e1785f9e56e090c4096ce228c29f2",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10249",
+          "componentKey": "48c3087bf6d6f04d12ddcfcb4d7c5d9adea75bc4",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10253",
+          "componentKey": "ce9cd6520036f4969a4ed71927d74992cfbf50cb",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10257",
+          "componentKey": "0f484b709d4d406985f0b9220029bf01aba4a40d",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10261",
+          "componentKey": "4b90a2706783086bb17c1f057cde6d07338d3af9",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10265",
+          "componentKey": "e397599c48c389854d219d3a15a833b48db9e9fb",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10269",
+          "componentKey": "4ae5cc2b90606ef2153b6954c5d2800cac53cd16",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10273",
+          "componentKey": "1a909cb686195186ea52042881c1828fcb30a9e7",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10277",
+          "componentKey": "1eb6ade6394f0525bb2f5f78c77dc7dd5c8413e5",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10280",
+          "componentKey": "2d5cacc1353e51f443cd0a210eef772bc010b89d",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10283",
+          "componentKey": "f4104c4e9803663f116c0bd1fefe7e79d13ed47b",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10286",
+          "componentKey": "685026d64d6d64bc8864ad108c0c89f7444b67a2",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10289",
+          "componentKey": "a82bb1866fa60048a56ecdfd42bda6add4701bec",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10292",
+          "componentKey": "1992b29f8bf1e4dc7e9d3340abb868403514ad15",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10295",
+          "componentKey": "e28a90876bd97bea315f4f1e112686ec6c16c0c8",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10298",
+          "componentKey": "02cfdf731fe60252c513dafa494f2d5a0f84fa49",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        }
+      ]
+    },
+    "StepsPreview": {
+      "name": "StepsPreview",
+      "label": "步骤条",
+      "module": "Steps",
+      "properties": {
+        "布局": "direction",
+        "数量": "stepCount",
+        "迷你版": "mini",
+        "标题文本": "showTitle",
+        "描述文本": "showDescription"
+      },
+      "variants": [
+        {
+          "nodeId": "166:10157",
+          "componentKey": "491d5cf0f706421e369b351477bf336182879aa0",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10162",
+          "componentKey": "0f92f25455b6402b2b38d3b7e5a1bfd8f9ee1c6b",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10167",
+          "componentKey": "2698119deab0777759a289a390a5d5d99e6e2133",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10172",
+          "componentKey": "1105fa7341964f3ac7c007ae8c1ea26e288db377",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10177",
+          "componentKey": "e5bc8f8801d5e3876dcd2e57cd79354cdb77bf74",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10182",
+          "componentKey": "e09f18a5b773d63adf1070d5881c97de78e69462",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10187",
+          "componentKey": "cb4963adaa2304467ae50c29b4c1b0deb364c80c",
+          "props": {
+            "direction": "水平",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10192",
+          "componentKey": "b642cf57af9c8758c07dbf5f50e4e71b7479a0eb",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 4,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10197",
+          "componentKey": "4f9da515612693bb3275c946ec50fa444927cf32",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10203",
+          "componentKey": "19744a5a2b1f6fe09ec5c0eda08b7ea151e3db45",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10209",
+          "componentKey": "b5274a2cd80ba58ae9d2326c0c6ad36948174750",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10215",
+          "componentKey": "95982d2beb57558b35954ec47c425ca8407a7c97",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10221",
+          "componentKey": "0312732c37e93054d03eb5e58563579bd031dbec",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10227",
+          "componentKey": "194fd1ed0a2aef35ba3db28d97b9517dc5ec87a5",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10233",
+          "componentKey": "b42cee9f20e0407b8e871a751d5228a56a4904c3",
+          "props": {
+            "direction": "水平",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10239",
+          "componentKey": "c8e58f035db414f1df0785879cd25692cd2c8ad7",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 5,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10245",
+          "componentKey": "25e6b8fc189e1785f9e56e090c4096ce228c29f2",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10249",
+          "componentKey": "48c3087bf6d6f04d12ddcfcb4d7c5d9adea75bc4",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10253",
+          "componentKey": "ce9cd6520036f4969a4ed71927d74992cfbf50cb",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10257",
+          "componentKey": "0f484b709d4d406985f0b9220029bf01aba4a40d",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10261",
+          "componentKey": "4b90a2706783086bb17c1f057cde6d07338d3af9",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10265",
+          "componentKey": "e397599c48c389854d219d3a15a833b48db9e9fb",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10269",
+          "componentKey": "4ae5cc2b90606ef2153b6954c5d2800cac53cd16",
+          "props": {
+            "direction": "水平",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10273",
+          "componentKey": "1a909cb686195186ea52042881c1828fcb30a9e7",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 3,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10277",
+          "componentKey": "1eb6ade6394f0525bb2f5f78c77dc7dd5c8413e5",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10280",
+          "componentKey": "2d5cacc1353e51f443cd0a210eef772bc010b89d",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10283",
+          "componentKey": "f4104c4e9803663f116c0bd1fefe7e79d13ed47b",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": true
+          }
+        },
+        {
+          "nodeId": "166:10286",
+          "componentKey": "685026d64d6d64bc8864ad108c0c89f7444b67a2",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": true,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10289",
+          "componentKey": "a82bb1866fa60048a56ecdfd42bda6add4701bec",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10292",
+          "componentKey": "1992b29f8bf1e4dc7e9d3340abb868403514ad15",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": true,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10295",
+          "componentKey": "e28a90876bd97bea315f4f1e112686ec6c16c0c8",
+          "props": {
+            "direction": "水平",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        },
+        {
+          "nodeId": "166:10298",
+          "componentKey": "02cfdf731fe60252c513dafa494f2d5a0f84fa49",
+          "props": {
+            "direction": "垂直",
+            "stepCount": 2,
+            "mini": false,
+            "showTitle": false,
+            "showDescription": false
+          }
+        }
+      ]
+    },
+    "Switch": {
+      "name": "Switch",
+      "label": "开关",
+      "module": "Switch",
+      "properties": {
+        "开启": "checked",
+        "禁用": "disabled",
+        "内嵌文字": "showText"
+      },
+      "variants": [
+        {
+          "nodeId": "110:5022",
+          "componentKey": "76cbebac76b68495199f01cfdd24a50baf6531b1",
+          "props": {
+            "checked": true,
+            "disabled": false,
+            "showText": false
+          }
+        },
+        {
+          "nodeId": "110:5024",
+          "componentKey": "eccedc42f5809fd74a93bade00cc1d9ac8a973bb",
+          "props": {
+            "checked": true,
+            "disabled": false,
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "110:5032",
+          "componentKey": "6f8726325f01fb7f0e8df28b598a93f538406b84",
+          "props": {
+            "checked": false,
+            "disabled": false,
+            "showText": false
+          }
+        },
+        {
+          "nodeId": "110:5034",
+          "componentKey": "d9f02667c997c844f52fd5ac3331c9e793464ae7",
+          "props": {
+            "checked": false,
+            "disabled": false,
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "110:5042",
+          "componentKey": "63300c9754dacdf663532ebf142e9eccf5c3a312",
+          "props": {
+            "checked": true,
+            "disabled": true,
+            "showText": false
+          }
+        },
+        {
+          "nodeId": "110:5044",
+          "componentKey": "700e245a7a0d1c9b278df56c97667fd4a437c106",
+          "props": {
+            "checked": true,
+            "disabled": true,
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "110:5052",
+          "componentKey": "b30fd024d2597b870260bbfcf38096207701f781",
+          "props": {
+            "checked": false,
+            "disabled": true,
+            "showText": false
+          }
+        },
+        {
+          "nodeId": "110:5054",
+          "componentKey": "d01a26d263807a1119dc74888194bad3c355d54c",
+          "props": {
+            "checked": false,
+            "disabled": true,
+            "showText": true
+          }
+        }
+      ]
+    },
+    "TabItem": {
+      "name": "TabItem",
+      "label": "选项卡单元",
+      "module": "Tabs",
+      "properties": {
+        "尺寸": "size",
+        "选中": "selected",
+        "✍️ 选项文本#74:5": "children"
+      },
+      "variants": [
+        {
+          "nodeId": "104:3860",
+          "componentKey": "497c6dc501a9c38ea342792210336cfd588b6943",
+          "props": {
+            "appearance": "常规",
+            "size": "大",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "104:3862",
+          "componentKey": "4b83bf3f9d6add77136386103fdb098683b06cfe",
+          "props": {
+            "appearance": "常规",
+            "size": "大",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "104:3864",
+          "componentKey": "e944d8508fe3311f9576261feeff47ed29ad13e3",
+          "props": {
+            "appearance": "常规",
+            "size": "中",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "104:3866",
+          "componentKey": "ae6c9024be7bfa2ec86c0b71744bd2603060cb73",
+          "props": {
+            "appearance": "常规",
+            "size": "中",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "104:3868",
+          "componentKey": "5cec8504ac33afe25905a751681b7d96d5e605a4",
+          "props": {
+            "appearance": "常规",
+            "size": "小",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "104:3870",
+          "componentKey": "2a95ffded8259bd9eac3f12d823d8886a4bd4499",
+          "props": {
+            "appearance": "常规",
+            "size": "小",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "101:290",
+          "componentKey": "fc6b20f0735fcf4dd7f0fdc37c542d7e6793d950",
+          "props": {
+            "appearance": "横线",
+            "size": "大",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "101:293",
+          "componentKey": "72b5e21ce98b4834731d926a4223d44de5a2bcbc",
+          "props": {
+            "appearance": "横线",
+            "size": "大",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "101:488",
+          "componentKey": "71a7ea4a1b32c5a7fde0d1ee316c0062f8a2f69d",
+          "props": {
+            "appearance": "横线",
+            "size": "中",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "101:490",
+          "componentKey": "0c222406af6a2f6c9a13d44b3ebc4ce62bc7308a",
+          "props": {
+            "appearance": "横线",
+            "size": "中",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "101:509",
+          "componentKey": "e13be2a4f9457c6ab6aa8ab06d5f9e614f7b67fe",
+          "props": {
+            "appearance": "横线",
+            "size": "小",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "101:511",
+          "componentKey": "5c4406348e2011cf11751a05a5887d1425f09dd3",
+          "props": {
+            "appearance": "横线",
+            "size": "小",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "101:493",
+          "componentKey": "04a244d33ee5542c824a079c47a00e72c7b68e9a",
+          "props": {
+            "appearance": "填充",
+            "size": "大",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "101:495",
+          "componentKey": "5ce291522cc4006c95d499b8ae0cdcc94fc8651b",
+          "props": {
+            "appearance": "填充",
+            "size": "大",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "101:497",
+          "componentKey": "ad04b69fad9ef9298a3b34a59905027b95558b7f",
+          "props": {
+            "appearance": "填充",
+            "size": "中",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "101:499",
+          "componentKey": "7473963bcbf49757d1250e4819218b731cbdd3f4",
+          "props": {
+            "appearance": "填充",
+            "size": "中",
+            "selected": false
+          }
+        },
+        {
+          "nodeId": "101:513",
+          "componentKey": "b5ed7f46c46d5553eade557e89a6c94baa1d4fa9",
+          "props": {
+            "appearance": "填充",
+            "size": "小",
+            "selected": true
+          }
+        },
+        {
+          "nodeId": "101:515",
+          "componentKey": "c761e6502d0d2c27dfa860c73d26e722a0a04700",
+          "props": {
+            "appearance": "填充",
+            "size": "小",
+            "selected": false
+          }
+        }
+      ]
+    },
+    "Tabs": {
+      "name": "Tabs",
+      "label": "选项卡",
+      "module": "Tabs",
+      "properties": {
+        "样式": "appearance",
+        "尺寸": "size",
+        "Slot#101:0": "items",
+        "插槽#101:3": "items"
+      },
+      "variants": [
+        {
+          "nodeId": "101:528",
+          "componentKey": "d0e16a9980e15c7017443b8a2b8cf4852c26c0d5",
+          "props": {
+            "appearance": "常规",
+            "size": "大"
+          }
+        },
+        {
+          "nodeId": "104:3898",
+          "componentKey": "35b3584514372396b39f835fe1f4e3c4a9db1fca",
+          "props": {
+            "appearance": "常规",
+            "size": "中"
+          }
+        },
+        {
+          "nodeId": "104:3916",
+          "componentKey": "e5271b49134cc8f5b5e5641262dc996efcd864c5",
+          "props": {
+            "appearance": "常规",
+            "size": "小"
+          }
+        },
+        {
+          "nodeId": "104:3872",
+          "componentKey": "44d073a8dafa7da20ec2e23514dc3ab9ebacc5f7",
+          "props": {
+            "appearance": "横线",
+            "size": "大"
+          }
+        },
+        {
+          "nodeId": "104:3902",
+          "componentKey": "58eb3d1972f01b9473d275c0969372cb071dedf3",
+          "props": {
+            "appearance": "横线",
+            "size": "中"
+          }
+        },
+        {
+          "nodeId": "104:3920",
+          "componentKey": "5eb77f4a6cd49573e39917590220c1d8cd1bbfde",
+          "props": {
+            "appearance": "横线",
+            "size": "小"
+          }
+        },
+        {
+          "nodeId": "101:527",
+          "componentKey": "6b0217ad033940bbf2c9272ff5d8abdfc4308e58",
+          "props": {
+            "appearance": "填充",
+            "size": "大"
+          }
+        },
+        {
+          "nodeId": "104:3906",
+          "componentKey": "992d635becb72f6292bb35720e6cbae0c8704fd0",
+          "props": {
+            "appearance": "填充",
+            "size": "中"
+          }
+        },
+        {
+          "nodeId": "104:3924",
+          "componentKey": "0fb8d334626c259f44556bc6dba681db86ec9714",
+          "props": {
+            "appearance": "填充",
+            "size": "小"
+          }
+        }
+      ]
+    },
+    "Tag": {
+      "name": "Tag",
+      "label": "标签",
+      "module": "Tag",
+      "properties": {
+        "场景": "scene",
+        "大小": "size",
+        "样式": "appearance",
+        "icon#46:99": "icon",
+        "关闭#46:124": "closable"
+      },
+      "variants": [
+        {
+          "nodeId": "46:13592",
+          "componentKey": "b9b48ec4944ea7deb28c22744231b13a3a64dd4c",
+          "props": {
+            "scene": "成功",
+            "size": "16",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:15656",
+          "componentKey": "5bdef0db9226872e091c741cfe0f74068b7ec9d3",
+          "props": {
+            "scene": "成功",
+            "size": "18",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:17000",
+          "componentKey": "350fccd3516d0758162a2d80838d864a4aa056f0",
+          "props": {
+            "scene": "成功",
+            "size": "20",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:14900",
+          "componentKey": "be80f17f7c5eb00b1f686173df58957e7485a53d",
+          "props": {
+            "scene": "普通",
+            "size": "16",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:15660",
+          "componentKey": "b9910355a0c9b415aeb2988d84dfc813afa84a12",
+          "props": {
+            "scene": "普通",
+            "size": "18",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:17004",
+          "componentKey": "690ce4667c4c8ad7596eea4b501144cefe8016bd",
+          "props": {
+            "scene": "普通",
+            "size": "20",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:13591",
+          "componentKey": "37a64242fb0762185482f9905f1c7ef6639420c3",
+          "props": {
+            "scene": "错误",
+            "size": "16",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:15664",
+          "componentKey": "9c3154162819dfd2f8fa903788f9fbbdd9cba59b",
+          "props": {
+            "scene": "错误",
+            "size": "18",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:17008",
+          "componentKey": "20b4f3191b0d7513ec8145f86c9e459c9d8e3b7b",
+          "props": {
+            "scene": "错误",
+            "size": "20",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:13720",
+          "componentKey": "f7329785c06bc867f9cc5ab90b8ea1ecd73f605c",
+          "props": {
+            "scene": "警告",
+            "size": "16",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:15668",
+          "componentKey": "690602330ea8155070cb26438130527a196a4bd1",
+          "props": {
+            "scene": "警告",
+            "size": "18",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:17012",
+          "componentKey": "55f2b4ea8853330520803b35c4029e8c636c9965",
+          "props": {
+            "scene": "警告",
+            "size": "20",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:13732",
+          "componentKey": "eac00baa879685ae116900a02f66b16da9d240ef",
+          "props": {
+            "scene": "常规",
+            "size": "16",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:15672",
+          "componentKey": "12e2ca2008b2e3c5e22830495eab598bce75e935",
+          "props": {
+            "scene": "常规",
+            "size": "18",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:17016",
+          "componentKey": "234c07220e9d63a844e5bdaab822bd0c18407acd",
+          "props": {
+            "scene": "常规",
+            "size": "20",
+            "appearance": "常规"
+          }
+        },
+        {
+          "nodeId": "46:13589",
+          "componentKey": "07166fa9548cb3ae8e106177c7d02d480d9325e9",
+          "props": {
+            "scene": "成功",
+            "size": "16",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:15688",
+          "componentKey": "16ba3e1be3cfaf55d12fd419d849c8bc357ae0c7",
+          "props": {
+            "scene": "成功",
+            "size": "18",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:17032",
+          "componentKey": "28a641e31cbf3ba27390cbd1fbf2085b5df63906",
+          "props": {
+            "scene": "成功",
+            "size": "20",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:14904",
+          "componentKey": "fdd62d374b64626a77d8d2b53824789805e26bc1",
+          "props": {
+            "scene": "普通",
+            "size": "16",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:15692",
+          "componentKey": "18f8729deac19a90fe646c5f3ef862aae492f153",
+          "props": {
+            "scene": "普通",
+            "size": "18",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:17036",
+          "componentKey": "667f3578801e6db65649b9637cb4bc64118d32b6",
+          "props": {
+            "scene": "普通",
+            "size": "20",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:13588",
+          "componentKey": "40c9b3020402538a5b2ffe8fb6f31860ee55286e",
+          "props": {
+            "scene": "错误",
+            "size": "16",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:15696",
+          "componentKey": "9401710ba23b8a16f8353d83fd8a20156c93aeb9",
+          "props": {
+            "scene": "错误",
+            "size": "18",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:17040",
+          "componentKey": "313c2699a5d9277eecf2a7970c4d20d3aba1cb95",
+          "props": {
+            "scene": "错误",
+            "size": "20",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:13722",
+          "componentKey": "424c92f21f6f732a0117868394c70ca506d7e40d",
+          "props": {
+            "scene": "警告",
+            "size": "16",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:15700",
+          "componentKey": "54dfc04f9fd16f35b23d384d17e44cca5d5c5937",
+          "props": {
+            "scene": "警告",
+            "size": "18",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:17044",
+          "componentKey": "5df498f173c37824c476f7c513041a596833dfbb",
+          "props": {
+            "scene": "警告",
+            "size": "20",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:13734",
+          "componentKey": "7d4c4dc9afcf5d87e1f788c2d89b3d6e96d0046b",
+          "props": {
+            "scene": "常规",
+            "size": "16",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:15704",
+          "componentKey": "e07a867d87b4b0cd47db3e4a5cbb43eabcd63944",
+          "props": {
+            "scene": "常规",
+            "size": "18",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:17048",
+          "componentKey": "e1a8c234bc7de3cd976eb2dd7a1aeb5dcb727abe",
+          "props": {
+            "scene": "常规",
+            "size": "20",
+            "appearance": "填充"
+          }
+        },
+        {
+          "nodeId": "46:13590",
+          "componentKey": "2ab0106e254a3a2541d68d11f90907a17823b82a",
+          "props": {
+            "scene": "成功",
+            "size": "16",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:15720",
+          "componentKey": "2592537ebe645ee1818f5568c3d8e416d66c8d77",
+          "props": {
+            "scene": "成功",
+            "size": "18",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:17064",
+          "componentKey": "482a110b6744568cefbd428ac21aa9fd35d9f921",
+          "props": {
+            "scene": "成功",
+            "size": "20",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:14908",
+          "componentKey": "8882c4a89e4ec561162487fed6365e365caf7f2c",
+          "props": {
+            "scene": "普通",
+            "size": "16",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:15724",
+          "componentKey": "4dbc16a1762b163dcd0211dccef538d3fc763c85",
+          "props": {
+            "scene": "普通",
+            "size": "18",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:17068",
+          "componentKey": "71edd51a781743bb80f47e55ede7f1af9d2b26ce",
+          "props": {
+            "scene": "普通",
+            "size": "20",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:13587",
+          "componentKey": "bd64fe67bcccd36bc37140a7a7d043ed660166dc",
+          "props": {
+            "scene": "错误",
+            "size": "16",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:15728",
+          "componentKey": "e67d64a24daf4552b05f1b1b5c6de2ecad9fcb76",
+          "props": {
+            "scene": "错误",
+            "size": "18",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:17072",
+          "componentKey": "bfe43f74e57db84e5f05d7b1f35464eee37a06bd",
+          "props": {
+            "scene": "错误",
+            "size": "20",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:13724",
+          "componentKey": "ef97d214e919cfc7b1079a7323f0d1256e528325",
+          "props": {
+            "scene": "警告",
+            "size": "16",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:15732",
+          "componentKey": "6ee2b2d35a5f6ee2d63b8d9c726a813410347ebf",
+          "props": {
+            "scene": "警告",
+            "size": "18",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:17076",
+          "componentKey": "87aeb1a8acf26e5debae5f6836a68b3046878222",
+          "props": {
+            "scene": "警告",
+            "size": "20",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:13736",
+          "componentKey": "3f54abe66ad89fc1dcfc8349f2434c247350235f",
+          "props": {
+            "scene": "常规",
+            "size": "16",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:15736",
+          "componentKey": "b4c86a8b9187dfd90adcdf70df801cbb30160176",
+          "props": {
+            "scene": "常规",
+            "size": "18",
+            "appearance": "线框"
+          }
+        },
+        {
+          "nodeId": "46:17080",
+          "componentKey": "016b6b4711cd7a343b6fb3483eea9b53a2758be6",
+          "props": {
+            "scene": "常规",
+            "size": "20",
+            "appearance": "线框"
+          }
+        }
+      ]
+    },
+    "Title": {
+      "name": "Title",
+      "label": "标题",
+      "module": "Title",
+      "properties": {
+        "尺寸": "size",
+        "强化操作": "emphasized",
+        "操作#159:70": "showAction"
+      },
+      "variants": [
+        {
+          "nodeId": "159:5668",
+          "componentKey": "ea4d6bf66f0937ba80babc733c3d13b78868ae54",
+          "props": {
+            "size": "大",
+            "emphasized": false
+          }
+        },
+        {
+          "nodeId": "159:5667",
+          "componentKey": "3daa9dbaeb3821ee9986e1d25554dfba06c9bd33",
+          "props": {
+            "size": "小",
+            "emphasized": false
+          }
+        },
+        {
+          "nodeId": "159:5666",
+          "componentKey": "ec41b8b52c63f2e593c3d865dc1e31fc1ddd91a2",
+          "props": {
+            "size": "大",
+            "emphasized": true
+          }
+        },
+        {
+          "nodeId": "159:5665",
+          "componentKey": "c1f89bd29ea4a61f086ebfecf52d0cea8a36ef1f",
+          "props": {
+            "size": "小",
+            "emphasized": true
+          }
+        }
+      ]
+    },
+    "Toast": {
+      "name": "Toast",
+      "label": "Toast",
+      "module": "Toast",
+      "properties": {
+        "显示文本#97:10": "showText",
+        "✍️ 提示文本#97:16": "message",
+        "✍️ 成功提示#97:22": "message",
+        "✍️ 错误文本#97:28": "message",
+        "✍️ 警告提示#97:34": "message",
+        "✍️ 加载文本#97:40": "message",
+        "基础用法": "type",
+        "成功提示": "type",
+        "错误提示": "type",
+        "警告提示": "type",
+        "加载状态": "type"
+      },
+      "variants": [
+        {
+          "nodeId": "168:11788",
+          "componentKey": "b79bef620b06cc6b1ec88d879022d69ac0759066",
+          "props": {
+            "type": "基础用法",
+            "message": "Tips",
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "168:11790",
+          "componentKey": "cb9db9e84e12e8e4bbb774f68df8123ffff96298",
+          "props": {
+            "type": "成功提示",
+            "message": "Success tips",
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "168:11793",
+          "componentKey": "1d8a0d093463ab327fe79678e1fe6a4b5f91bdb9",
+          "props": {
+            "type": "错误提示",
+            "message": "Error tips",
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "168:11796",
+          "componentKey": "c490a6177c2ca4f6245f27e37ba0cc4e273f3c2a",
+          "props": {
+            "type": "警告提示",
+            "message": "Warning tips",
+            "showText": true
+          }
+        },
+        {
+          "nodeId": "168:11799",
+          "componentKey": "f6caf5f4bde3064bef871857b8ac535857f6487a",
+          "props": {
+            "type": "加载状态",
+            "message": "Warning tips",
+            "showText": true
+          }
+        }
+      ]
+    }
+  }
+}

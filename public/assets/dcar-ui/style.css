@@ -1,0 +1,520 @@
+/* Extracted from Figma: 组件和样式 / 颜色组件 / Mode 1.
+   58 existing variables. No Figma variables were created by this export. */
+:root {
+  /* 主色 */
+  --color-primary-50: #EEFBF6; /* 主色/1 · 主色色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-primary-100: #CBF1E3; /* 主色/2 · 主色色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-primary-200: #A1E5CC; /* 主色/3 · 主色色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-primary-400: #39C994; /* 主色/4 · 主色色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-primary-500: #13BF80; /* 主色/5 · 主色色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-primary-600: #10A06C; /* 主色/6 · 主色色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 错误 */
+  --color-error-50: #FDF0F0; /* 错误/1 · 错误色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-error-100: #F7CFCF; /* 错误/2 · 错误色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-error-200: #F1A8A8; /* 错误/3 · 错误色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-error-400: #E24949; /* 错误/4 · 错误色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-error-500: #DC2626; /* 错误/5 · 错误色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-error-600: #B92020; /* 错误/6 · 错误色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 提醒 */
+  --color-warning-50: #FEF7EF; /* 提醒/1 · 提醒色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-warning-100: #FDE5CE; /* 提醒/2 · 提醒色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-warning-200: #FBD0A5; /* 提醒/3 · 提醒色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-warning-400: #F79D43; /* 提醒/4 · 提醒色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-warning-500: #F58A1F; /* 提醒/5 · 提醒色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-warning-600: #CE741A; /* 提醒/6 · 提醒色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 蓝色 */
+  --color-blue-50: #F0F4FE; /* 蓝色/1 · 蓝色色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-blue-100: #CFDDFB; /* 蓝色/2 · 蓝色色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-blue-200: #A8C1F7; /* 蓝色/3 · 蓝色色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-blue-400: #487CEE; /* 蓝色/4 · 蓝色色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-blue-500: #2563EB; /* 蓝色/5 · 蓝色色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-blue-600: #1F53C5; /* 蓝色/6 · 蓝色色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 黄色 */
+  --color-yellow-50: #FCF9ED; /* 黄色/1 · 黄色色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-yellow-100: #F7EBC7; /* 黄色/2 · 黄色色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-yellow-200: #F0DB99; /* 黄色/3 · 黄色色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-yellow-400: #DFB329; /* 黄色/4 · 黄色色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-yellow-500: #D9A400; /* 黄色/5 · 黄色色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-yellow-600: #B68A00; /* 黄色/6 · 黄色色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 青色 */
+  --color-cyan-50: #EEFAFC; /* 青色/1 · 青色色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-cyan-100: #C8EFF6; /* 青色/2 · 青色色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-cyan-200: #9BE2EE; /* 青色/3 · 青色色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-cyan-400: #2EC2DB; /* 青色/4 · 青色色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-cyan-500: #06B6D4; /* 青色/5 · 青色色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-cyan-600: #0599B2; /* 青色/6 · 青色色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 紫色 */
+  --color-purple-50: #F6F1FE; /* 紫色/1 · 紫色色阶 50（浅背景）。用于同色系标签、轻提示和选中项浅底；文字/图标搭配同色系 600。 */
+  --color-purple-100: #E2D4FB; /* 紫色/2 · 紫色色阶 100（浅描边与弱边界）。用于组件浅描边、弱分割线和浅色交互底；避免作为小字号文字。 */
+  --color-purple-200: #CBB0F8; /* 紫色/3 · 紫色色阶 200（禁用/弱强调底色）。用于禁用态、弱强调底色和低强调图形；正文应搭配文字色变量。 */
+  --color-purple-400: #915AF0; /* 紫色/4 · 紫色色阶 400（悬停/过渡）。用于 hover、聚焦前的交互反馈和轻强调图标。 */
+  --color-purple-500: #7C3AED; /* 紫色/5 · 紫色色阶 500（默认强调）。用于该语义色的默认强调、状态标签和关键图标；实心底上的文字需确保对比度。 */
+  --color-purple-600: #6831C7; /* 紫色/6 · 紫色色阶 600（按下与深色强调）。用于按下态、深色图标和浅色底上的强调文字；优先用于小字号状态文字。 */
+  /* 文字 */
+  --color-text-inverse: #FFFFFF; /* 文字/1 · 反白文字色。用于品牌色、深色或高对比实心底上的文字与符号；不要用于浅色背景。 */
+  --color-text-disabled: #C9CDD4; /* 文字/2 · 禁用文字色。用于不可操作控件、禁用标签及不可用状态的文字；不要用于正文。 */
+  --color-text-tertiary: #86909C; /* 文字/3 · 辅助文字色。用于说明、占位提示、次级信息和低优先级元数据。 */
+  --color-text-secondary: #4E5969; /* 文字/4 · 次级正文色。用于标签文案、辅助标题、说明信息和非核心操作文字。 */
+  --color-text-primary: #1D2129; /* 文字/5 · 主文字色。用于标题、正文、关键数字及需要明确识别的默认文字。 */
+  /* 填充 */
+  --color-fill-white: #FFFFFF; /* 填充/1 · 基础白色填充。用于卡片、输入容器、白色图形和反白表面。 */
+  --color-fill-subtle: #F7F8FA; /* 填充/2 · 浅灰默认填充。用于普通按钮、次级容器和弱分区背景。 */
+  --color-fill-interactive: #F2F3F4; /* 填充/3 · 浅灰交互填充。用于普通按钮按下态、轻微 hover 和弱强调区域。 */
+  --color-fill-muted: #E5E6EB; /* 填充/4 · 中性浅灰填充。用于弱分割、细边界和需要轻量区分的底色。 */
+  --color-fill-disabled: #C8CDD4; /* 填充/5 · 禁用/占位填充。用于禁用图形、不可用控件和低优先级占位表面；不用于正文。 */
+  --color-fill-6: #86909C; /* 填充/6 · Figma 原 Web 命名重复，代码侧独立命名 */
+  --color-fill-7: #4E5969; /* 填充/7 · Figma 原 Web 命名重复，代码侧独立命名 */
+  --color-fill-8: #1D2129; /* 填充/8 · Figma 原 Web 命名重复，代码侧独立命名 */
+  /* 线条 */
+  --color-border-default: #E5E6EB; /* 线条/1 · 默认边框与分割线。用于卡片、输入框和内容分区的弱边界，保持低对比。 */
+  /* 特殊 */
+  --color-overlay-backdrop: rgba(0, 0, 0, 0.5); /* 特殊/遮罩 · 页面遮罩。黑色 50% 透明度，用于模态弹窗/抽屉打开时的背景遮挡；不作为常规内容底色。 */
+  --color-toast-background: rgba(0, 0, 0, 0.8); /* 特殊/toast背景 · Toast 与短时浮层背景。黑色 80% 透明度，搭配反白文字/图标；仅用于临时反馈层。 */
+}
+
+.dc-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-sizing: border-box;
+  white-space: nowrap;
+  line-height: 1.4;
+  font-family: "DC PingFang","PingFang SC", "Microsoft YaHei", sans-serif;
+  appearance: none;
+  border: 0;
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+  transition: none;
+}
+.dc-button:focus-visible { outline: 3px solid var(--color-primary-200); outline-offset: 3px; }
+.dc-button:disabled { cursor: not-allowed; }
+.dc-button--44 { height:44px; padding:0 16px; border-radius:8px; font-size:16px; font-weight:var(--dc-font-medium,500); }
+.dc-button--36 { height:36px; padding:0 16px; border-radius:8px; font-size:14px; font-weight:var(--dc-font-medium,500); }
+.dc-button--28 { height:28px; padding:0 12px; border-radius:6px; font-size:12px; font-weight:400; }
+.dc-button--24 { height:24px; padding:0 12px; border-radius:6px; font-size:12px; font-weight:400; }
+.dc-button.is-rounded { border-radius:44px; padding-left:20px; padding-right:20px; }
+.dc-button--28.is-rounded,.dc-button--24.is-rounded { padding-left:16px; padding-right:16px; }
+
+.dc-button--主按钮 { background:var(--color-primary-500); color:var(--color-text-inverse); }
+.dc-button--主按钮:hover:not(:disabled):not(.is-pressed):not(:active) { background:var(--color-primary-400); }
+.dc-button--主按钮:active:not(:disabled),.dc-button--主按钮.is-pressed { background:var(--color-primary-600); transform:none; }
+.dc-button--主按钮:disabled { background:var(--color-primary-100); color:var(--color-primary-50); }
+
+.dc-button--次按钮 { background:var(--color-primary-50); color:var(--color-primary-500); }
+.dc-button--次按钮:hover:not(:disabled):not(.is-pressed):not(:active) { background:color-mix(in srgb,var(--color-primary-50),var(--color-primary-100) 50%); }
+.dc-button--次按钮:active:not(:disabled),.dc-button--次按钮.is-pressed { background:var(--color-primary-100); transform:none; }
+.dc-button--次按钮:disabled { background:var(--color-primary-50); color:var(--color-primary-100); }
+
+.dc-button--线框按钮 { background:transparent; color:var(--color-primary-500); border:1px solid var(--color-primary-500); }
+.dc-button--线框按钮:hover:not(:disabled):not(.is-pressed):not(:active) { background:var(--color-primary-50); border-color:var(--color-primary-400); }
+.dc-button--线框按钮:active:not(:disabled),.dc-button--线框按钮.is-pressed { background:transparent; border-color:var(--color-primary-600); transform:none; }
+.dc-button--线框按钮:disabled { color:var(--color-primary-100); border-color:var(--color-primary-100); }
+
+.dc-button--普通按钮 { background:var(--color-fill-subtle); color:var(--color-text-primary); }
+.dc-button--普通按钮:hover:not(:disabled):not(.is-pressed):not(:active) { background:color-mix(in srgb,var(--color-fill-subtle),var(--color-fill-interactive) 50%); }
+.dc-button--普通按钮:active:not(:disabled),.dc-button--普通按钮.is-pressed { background:var(--color-fill-interactive); transform:none; }
+.dc-button--普通按钮:disabled { background:var(--color-fill-subtle); color:var(--color-text-disabled); }
+
+.dc-button--线框按钮.dc-button--28.is-pressed,.dc-button--线框按钮.dc-button--24.is-pressed { color:var(--color-primary-600); }
+
+.dc-button-icon {display:block;flex:none;color:inherit;}
+.dc-button-icon path {stroke:currentColor;}
+.dc-button--线框按钮.dc-button--28:active:not(:disabled),.dc-button--线框按钮.dc-button--24:active:not(:disabled) {color:var(--color-primary-600);}
+.dc-button--主按钮.is-pressed:disabled {background:var(--color-primary-100);color:var(--color-primary-50);}
+.dc-button--次按钮.is-pressed:disabled {background:var(--color-primary-50);color:var(--color-primary-100);}
+.dc-button--线框按钮.is-pressed:disabled {color:var(--color-primary-100);border-color:var(--color-primary-100);}
+.dc-button--普通按钮.is-pressed:disabled {background:var(--color-fill-subtle);color:var(--color-text-disabled);}
+
+/* Tag: Figma 46:13593 */
+.dc-tag{display:inline-flex;box-sizing:border-box;align-items:center;justify-content:center;gap:2px;flex:none;vertical-align:middle;white-space:nowrap;border-radius:4px;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-weight:400;line-height:1.4;background:var(--tag-light);color:var(--tag-color);height:var(--tag-height);padding:0 var(--tag-padding);font-size:var(--tag-font);}
+.dc-tag[data-appearance="填充"]{background:var(--tag-color);color:var(--color-fill-white)}
+.dc-tag[data-appearance="线框"]{background:transparent;box-shadow:inset 0 0 0 .5px var(--tag-border)}
+.dc-tag__glyph{display:inline-block;flex:none;width:var(--tag-icon);height:var(--tag-icon);background:currentColor;mask-repeat:no-repeat;mask-position:center;mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center;-webkit-mask-size:contain}
+.dc-tag__close{display:inline-flex;align-items:center;justify-content:center;flex:none;padding:0;border:0;background:transparent;color:inherit;width:var(--tag-icon);height:var(--tag-icon);border-radius:2px;cursor:pointer}
+.dc-tag__close:hover{opacity:.65}.dc-tag__close:active{opacity:.45}.dc-tag__close:focus-visible{outline:1px solid currentColor;outline-offset:1px}
+.dc-tag[data-scene="普通"]{--tag-light:var(--color-fill-subtle);--tag-color:var(--color-text-secondary);--tag-border:var(--color-text-disabled)}
+.dc-tag[data-scene="成功"]{--tag-light:var(--color-primary-50);--tag-color:var(--color-primary-500);--tag-border:var(--color-primary-100)}
+.dc-tag[data-scene="错误"]{--tag-light:var(--color-error-50);--tag-color:var(--color-error-500);--tag-border:var(--color-error-100)}
+.dc-tag[data-scene="警告"]{--tag-light:var(--color-warning-50);--tag-color:var(--color-warning-500);--tag-border:var(--color-warning-100)}
+.dc-tag[data-scene="常规"]{--tag-light:var(--color-blue-50);--tag-color:var(--color-blue-500);--tag-border:var(--color-blue-100)}
+.dc-tag[data-size="16"]{--tag-height:16px;--tag-padding:4px;--tag-font:10px;--tag-icon:12px}
+.dc-tag[data-size="18"]{--tag-height:18px;--tag-padding:4px;--tag-font:10px;--tag-icon:12px}
+.dc-tag[data-size="20"]{--tag-height:20px;--tag-padding:6px;--tag-font:12px;--tag-icon:14px}
+.dc-tag__glyph--book{mask-image:url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAgMTQuNDk5N0g5QzcuMDY3IDE0LjQ5OTcgNS41IDE2LjA2NjcgNS41IDE3Ljk5OTdWMzEuOTk5N0M1LjUgMzMuOTMyNyA3LjA2NyAzNS40OTk3IDkgMzUuNDk5N0gzNUMzNi45MzMgMzUuNDk5NyAzOC41IDMzLjkzMjcgMzguNSAzMS45OTk3VjE3Ljk5OTdDMzguNSAxNi4wNjY3IDM2LjkzMyAxNC40OTk3IDM1IDE0LjQ5OTdIMzRNMjkgMTMuOTk5N1YxOS40OTk3TTIyIDExLjE0NzFDMTguNjE4MyA5LjI3OTkgMTYuMjE1OCA4LjU4MjQ1IDExLjkxNyA4LjYwMDI1QzEwLjg0NTEgOC42MDQ3MyAxMC4wMDAxIDkuNDkzNTggMTAgMTAuNTY1MVYyNS45NzcyQzEwLjAwMDQgMjcuMDkwNiAxMC45MTMgMjcuOTc2OSAxMi4wMjM5IDI4LjAzNzNDMTUuNzQ4NSAyOC4yMzk5IDE4LjIxMDYgMjkuMjYwMiAyMiAzMS45OTk3QzI1Ljc4OTQgMjkuMjYwMiAyOC4yNTE1IDI4LjIzOTkgMzEuOTc2MSAyOC4wMzczQzMzLjA4NyAyNy45NzY5IDMzLjk5OTYgMjcuMDkwNiAzNCAyNS45NzcyVjEwLjU2NTFDMzMuOTk5OSA5LjQ5MzU4IDMzLjE1NDkgOC42MDQ3MyAzMi4wODMgOC42MDAyNUMyNy43ODQyIDguNTgyNDUgMjUuMzgxNyA5LjI3OTkgMjIgMTEuMTQ3MVoiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+PC9zdmc+");-webkit-mask-image:url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAgMTQuNDk5N0g5QzcuMDY3IDE0LjQ5OTcgNS41IDE2LjA2NjcgNS41IDE3Ljk5OTdWMzEuOTk5N0M1LjUgMzMuOTMyNyA3LjA2NyAzNS40OTk3IDkgMzUuNDk5N0gzNUMzNi45MzMgMzUuNDk5NyAzOC41IDMzLjkzMjcgMzguNSAzMS45OTk3VjE3Ljk5OTdDMzguNSAxNi4wNjY3IDM2LjkzMyAxNC40OTk3IDM1IDE0LjQ5OTdIMzRNMjkgMTMuOTk5N1YxOS40OTk3TTIyIDExLjE0NzFDMTguNjE4MyA5LjI3OTkgMTYuMjE1OCA4LjU4MjQ1IDExLjkxNyA4LjYwMDI1QzEwLjg0NTEgOC42MDQ3MyAxMC4wMDAxIDkuNDkzNTggMTAgMTAuNTY1MVYyNS45NzcyQzEwLjAwMDQgMjcuMDkwNiAxMC45MTMgMjcuOTc2OSAxMi4wMjM5IDI4LjAzNzNDMTUuNzQ4NSAyOC4yMzk5IDE4LjIxMDYgMjkuMjYwMiAyMiAzMS45OTk3QzI1Ljc4OTQgMjkuMjYwMiAyOC4yNTE1IDI4LjIzOTkgMzEuOTc2MSAyOC4wMzczQzMzLjA4NyAyNy45NzY5IDMzLjk5OTYgMjcuMDkwNiAzNCAyNS45NzcyVjEwLjU2NTFDMzMuOTk5OSA5LjQ5MzU4IDMzLjE1NDkgOC42MDQ3MyAzMi4wODMgOC42MDAyNUMyNy43ODQyIDguNTgyNDUgMjUuMzgxNyA5LjI3OTkgMjIgMTEuMTQ3MVoiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+PC9zdmc+")}
+.dc-tag__glyph--close{mask-image:url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMzMuOTkyMyAxMEwyMiAyMS45OTYxTTIyIDIxLjk5NjFMMTAgMzRNMjIgMjEuOTk2MUwzNCAzNE0yMiAyMS45OTYxTDEwLjAwNzcgMTAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+PC9zdmc+");-webkit-mask-image:url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMzMuOTkyMyAxMEwyMiAyMS45OTYxTTIyIDIxLjk5NjFMMTAgMzRNMjIgMjEuOTk2MUwzNCAzNE0yMiAyMS45OTYxTDEwLjAwNzcgMTAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+PC9zdmc+")}
+
+
+/* Figma 标签卡 101:529 · Tabs / TabItem. 44px 高热区；横向吸收原间距，视觉尺寸与间距保持不变。 */
+.dc-tabs{display:inline-flex;align-items:center;gap:0;width:max-content;max-width:100%;overflow-x:auto;padding:0;margin-inline:-8px;vertical-align:middle;}
+.dc-tabs[data-size="大"]{--tabs-gap:24px}.dc-tabs[data-size="中"]{--tabs-gap:20px}.dc-tabs[data-size="小"]{--tabs-gap:16px}
+.dc-tabs[data-appearance="填充"][data-size="大"]{--tabs-gap:12px}.dc-tabs[data-appearance="填充"][data-size="中"]{--tabs-gap:8px}.dc-tabs[data-appearance="填充"][data-size="小"]{--tabs-gap:6px}
+.dc-tabs > .dc-tab:first-child{padding-left:calc(var(--tabs-gap)/2 + 8px)}
+.dc-tabs > .dc-tab:last-child{padding-right:calc(var(--tabs-gap)/2 + 8px)}
+.dc-tab{appearance:none;position:relative;display:inline-flex;flex:none;align-items:center;justify-content:center;box-sizing:border-box;white-space:nowrap;border:0;padding:0 calc(var(--tabs-gap)/2);height:44px;border-radius:0;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:var(--tab-font);font-weight:400;line-height:1.4;background:transparent;color:var(--color-text-primary);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.dc-tab[data-size="大"]{--tab-visual-height:42px;--tab-font:16px}.dc-tab[data-size="中"]{--tab-visual-height:36px;--tab-font:14px}.dc-tab[data-size="小"]{--tab-visual-height:29px;--tab-font:12px}
+.dc-tab__visual{position:relative;display:inline-flex;flex:none;align-items:center;justify-content:center;box-sizing:border-box;height:var(--tab-visual-height);padding:0;border-radius:var(--tab-radius,0px);white-space:nowrap;line-height:1.4;}
+.dc-tab[data-selected="true"] .dc-tab__visual{color:var(--color-primary-500);font-weight:var(--dc-font-medium,500)}
+.dc-tab[data-appearance="横线"][data-selected="true"] .dc-tab__visual::after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--color-primary-500)}
+.dc-tab[data-appearance="填充"] .dc-tab__visual{background:var(--color-fill-subtle);padding:0 var(--tab-px,0px)}
+.dc-tab[data-appearance="填充"][data-size="大"]{--tab-visual-height:28px;--tab-font:14px;--tab-px:12px;--tab-radius:8px}
+.dc-tab[data-appearance="填充"][data-size="中"]{--tab-visual-height:24px;--tab-font:14px;--tab-px:10px;--tab-radius:6px}
+.dc-tab[data-appearance="填充"][data-size="小"]{--tab-visual-height:21px;--tab-font:12px;--tab-px:8px;--tab-radius:4px}
+.dc-tab[data-appearance="填充"][data-selected="true"] .dc-tab__visual{background:var(--color-primary-500);color:var(--color-text-inverse)}
+.dc-tab[data-selected="false"]:hover .dc-tab__visual{color:var(--color-primary-500)}
+.dc-tab[data-appearance="填充"][data-selected="false"]:hover .dc-tab__visual{background:var(--color-fill-interactive)}
+.dc-tab:active .dc-tab__visual{opacity:.8}.dc-tab:focus-visible{outline:2px solid var(--color-primary-400);outline-offset:-2px;border-radius:4px}
+
+
+/* Figma 导航 101:2921 · 点击热区：图标 48×48；文字/按钮宽度自适应、高度 44。 */
+.dc-navigation{position:relative;display:block;box-sizing:border-box;width:376px;max-width:100%;height:44px;padding:0;overflow:visible;background:transparent;color:var(--color-text-primary);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;}
+.dc-navigation__left{position:absolute;left:0;top:50%;z-index:1;display:flex;align-items:center;justify-content:center;width:48px;height:48px;transform:translateY(-50%);}
+.dc-navigation__center{position:absolute;left:50%;top:0;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:min(280px,calc(100% - 128px));min-width:0;height:100%;overflow:hidden;transform:translateX(-50%);text-align:center;}
+.dc-navigation__center--tabs{justify-content:center;}
+.dc-navigation__title{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;font-weight:var(--dc-font-medium,500);line-height:1.4;color:var(--color-text-primary);}
+.dc-navigation__tabs{max-width:100%;}
+.dc-navigation__right{position:absolute;right:0;top:50%;z-index:1;display:flex;align-items:center;justify-content:center;width:48px;height:48px;overflow:visible;transform:translateY(-50%);}
+.dc-navigation__right--intrinsic{right:16px;width:max-content;min-width:0;height:44px;}
+.dc-navigation[data-right-visible="false"] .dc-navigation__right{right:0;width:48px;height:48px;}
+.dc-navigation__icon-button,.dc-navigation__icon-static{display:flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box;width:48px;height:48px;padding:0;border:0;border-radius:0;background:transparent;color:inherit;}
+.dc-navigation__icon-button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;color:#000;}
+.dc-navigation__icon-button:hover{background:transparent;color:var(--color-primary-500);}
+.dc-navigation__icon-button:active{background:transparent;color:var(--color-primary-600);}
+.dc-navigation__icon-button:focus-visible{outline:none;background:transparent;color:var(--color-primary-500);}
+.dc-navigation__icon-button:focus-visible .dc-navigation__icon-glyph{outline:2px solid var(--color-primary-400);outline-offset:3px;border-radius:2px;}
+.dc-navigation__icon-button:active:focus-visible{color:var(--color-primary-600);}
+.dc-navigation__icon-button img,.dc-navigation__icon-static img{display:block;width:16px;height:16px;object-fit:contain;flex:none;}
+
+/* Navigation right-side style variants from Figma node 101:2873. Text and button targets fill the 44px bar height. */
+.dc-navigation__text-action{position:static;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:max-content;min-width:0;height:44px;padding:0;border:0;background:transparent;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;font-weight:400;line-height:1.4;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.dc-navigation__text-action--strong{color:var(--color-primary-500);}
+.dc-navigation__text-action--regular{color:var(--color-text-tertiary);}
+.dc-navigation__text-action--strong:hover{color:var(--color-primary-600);}
+.dc-navigation__text-action--regular:hover{color:var(--color-text-secondary);}
+.dc-navigation__text-action:active{opacity:.72;}
+.dc-navigation__text-action:focus-visible,.dc-navigation__button-hitarea:focus-visible{outline:2px solid var(--color-primary-400);outline-offset:-2px;}
+.dc-navigation__button-hitarea{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:max-content;height:44px;padding:0;border:0;background:transparent;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.dc-navigation__button-visual{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:24px;padding:0 12px;border:0;border-radius:6px;background:var(--color-primary-500);color:var(--color-text-inverse);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;font-weight:400;line-height:1.4;white-space:nowrap;}
+.dc-navigation__button-hitarea:hover .dc-navigation__button-visual{background:var(--color-primary-400);}
+.dc-navigation__button-hitarea:active .dc-navigation__button-visual{background:var(--color-primary-600);}
+
+/* Figma Navigation 101:2919：嵌套标签卡固定使用横线样式、大尺寸。 */
+
+
+/* Avatar · Figma 110:4759 */
+.dc-avatar { display:inline-flex; position:relative; flex:none; align-items:center; justify-content:center; width:var(--avatar-size); height:var(--avatar-size); border-radius:var(--avatar-radius); background:var(--color-fill-muted); color:var(--color-text-inverse); font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif; font-size:var(--avatar-font); font-weight:var(--avatar-weight); line-height:1.4; overflow:hidden; box-sizing:border-box; padding:0; border:0; vertical-align:middle; user-select:none; }
+.dc-avatar__icon {display:block;flex:none; pointer-events:none;}
+.dc-avatar__photo {display:block; width:100%; height:100%; object-fit:cover; pointer-events:none;}
+.dc-avatar__text {max-width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; text-align:center; pointer-events:none;}
+button.dc-avatar {cursor:pointer; appearance:none;}
+button.dc-avatar:focus-visible {outline:2px solid var(--color-primary-500); outline-offset:3px;}
+
+/* Badge · Figma 110:4790. White stroke is inset and never changes outer dimensions. */
+.dc-badge{display:inline-flex;position:relative;flex:none;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:100px;background:var(--color-error-500);color:var(--color-text-inverse);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;font-weight:var(--dc-font-medium,500);line-height:1.4;vertical-align:middle;white-space:nowrap;user-select:none;pointer-events:none;}
+.dc-badge[data-appearance="小红点"]{width:8px;height:8px;padding:0;}
+.dc-badge[data-appearance="单数"]{width:16px;height:16px;padding:0 4px;}
+.dc-badge[data-appearance="多字符"]{min-width:16px;height:17px;padding:0 4px;}
+.dc-badge[data-overflow="true"]{min-width:30px;}
+.dc-badge[data-white-border="true"]::after{content:"";position:absolute;inset:0;border:1px solid var(--color-fill-white);border-radius:inherit;pointer-events:none;}
+.dc-badge-anchor{position:relative;display:inline-flex;align-items:center;vertical-align:middle;overflow:visible;}
+.dc-badge-anchor>.dc-badge{position:absolute;top:0;right:0;transform:translate(50%,-50%);z-index:1;}
+
+/* 开关 Switch · Figma 110:5021; 44px interactive target, original visual geometry. */
+.dc-switch{appearance:none;display:inline-flex;box-sizing:border-box;position:relative;align-items:center;justify-content:center;vertical-align:middle;flex:none;width:44px;height:44px;padding:0;border:0;background:transparent;color:inherit;cursor:pointer;user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.dc-switch:disabled{cursor:not-allowed;opacity:1;}
+.dc-switch:focus-visible{outline:2px solid var(--color-primary-500);outline-offset:2px;border-radius:8px;}
+.dc-switch__track{display:block;position:relative;box-sizing:border-box;width:40px;height:24px;border-radius:100px;background:var(--color-fill-muted);flex:none;pointer-events:none;transition:background-color .16s ease;}
+.dc-switch[data-show-text="true"] .dc-switch__track{width:44px;}
+.dc-switch[aria-checked="true"] .dc-switch__track{background:var(--color-primary-500);}
+.dc-switch:disabled .dc-switch__track{background:var(--color-fill-interactive);}
+.dc-switch:disabled[aria-checked="true"] .dc-switch__track{background:var(--color-primary-100);}
+.dc-switch__thumb{position:absolute;left:2px;top:2px;width:20px;height:20px;border-radius:50%;background:var(--color-fill-white);box-shadow:0 2px 4px rgba(0,0,0,.08);transition:left .16s ease;}
+.dc-switch[aria-checked="true"] .dc-switch__thumb{left:18px;}
+.dc-switch[data-show-text="true"][aria-checked="true"] .dc-switch__thumb{left:22px;}
+.dc-switch__label{position:absolute;top:2px;right:6px;width:14px;height:20px;display:flex;align-items:center;justify-content:center;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;font-weight:400;line-height:1.4;color:var(--color-text-tertiary);}
+.dc-switch[aria-checked="true"] .dc-switch__label{left:6px;right:auto;color:var(--color-text-inverse);}
+.dc-switch:disabled[aria-checked="false"] .dc-switch__label{color:var(--color-text-disabled);}
+@media(prefers-reduced-motion:reduce){.dc-switch__thumb,.dc-switch__track{transition:none;}}
+
+/* 单元格 / 单元组合 · Figma 110:4963 / 110:5314 */
+.dc-cell-group{display:flex;flex-direction:column;width:375px;max-width:100%;background:var(--color-fill-white);box-sizing:border-box;}
+.dc-cell{display:flex;width:100%;min-width:0;box-sizing:border-box;padding:0 0 0 16px;background:var(--color-fill-white);color:var(--color-text-primary);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-weight:400;line-height:1.4;min-height:54px;text-align:left;}
+.dc-cell__inner{display:flex;flex:1;min-width:0;align-items:center;gap:8px;padding:0 16px 0 0;position:relative;min-height:54px;box-sizing:border-box;}
+.dc-cell__inner::after{content:"";position:absolute;bottom:0;left:0;right:0;height:.5px;background:var(--color-border-default);pointer-events:none;}
+.dc-cell[data-type="标题列表"] .dc-cell__inner{min-height:74px;gap:12px;}
+.dc-cell[data-type="多行内容"] .dc-cell__inner{min-height:90px;padding-block:12px;}
+.dc-cell__label{flex:1;min-width:0;font-size:16px;line-height:22px;overflow-wrap:anywhere;}
+.dc-cell__label-stack{display:flex;flex:1;min-width:0;flex-direction:column;gap:2px;}
+.dc-cell__label-stack .dc-cell__label{flex:none;}
+.dc-cell__description{font-size:14px;line-height:20px;color:var(--color-text-tertiary);font-weight:400;}
+.dc-cell__label-stack .dc-cell__description{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dc-cell__description--small{font-size:12px;line-height:20px;}
+.dc-cell__side{flex:none;white-space:nowrap;max-width:50%;overflow:hidden;text-overflow:ellipsis;}
+.dc-cell__info{display:flex;flex:none;max-width:55%;min-width:0;flex-direction:column;align-items:flex-end;gap:8px;text-align:right;}
+.dc-cell__info>*{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dc-cell__avatar-label{display:flex;flex:1;min-width:0;align-items:center;gap:12px;}
+.dc-cell__leading{display:flex;align-items:center;flex:none;padding-right:4px;}
+.dc-cell__arrow{flex:none;display:block;}
+.dc-cell__switch-slot{display:flex;align-items:center;justify-content:center;width:40px;height:44px;flex:none;overflow:visible;}
+.dc-cell__switch-slot[data-show-text="true"]{width:44px;}
+.dc-cell[data-clickable="true"]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;}
+.dc-cell[data-clickable="true"]:hover{background:var(--color-fill-subtle);}
+.dc-cell[data-clickable="true"]:active{background:var(--color-fill-interactive);}
+.dc-cell[data-clickable="true"]:focus-visible{outline:2px solid var(--color-primary-400);outline-offset:-2px;}
+
+/* Figma 110:5679 · Countdown */
+.dc-countdown{display:inline-flex;flex:none;align-items:flex-start;box-sizing:border-box;white-space:nowrap;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;font-weight:400;line-height:1.4;color:var(--color-text-primary);--count-font:16px;--count-digit:24px;--count-radius:6px;--count-digit-font:14px;--count-weight:var(--dc-font-medium,500);--count-colon-h:22px;--count-plain-h:22px;--count-plain-y:0px;vertical-align:middle}
+.dc-countdown[data-size="中"]{--count-font:14px;--count-digit:20px;--count-radius:4px;--count-digit-font:12px;--count-colon-h:16px;--count-plain-h:20px;--count-plain-y:1px}
+.dc-countdown[data-size="小"]{--count-font:12px;--count-digit:18px;--count-radius:4px;--count-digit-font:10px;--count-weight:400;--count-colon-h:17px;--count-plain-h:17px;--count-plain-y:3px}
+.dc-countdown[data-custom="false"]{width:182px;height:22px;background:var(--color-fill-white);font-size:var(--count-font)}
+.dc-countdown__plain{display:flex;align-items:center;height:var(--count-plain-h);margin-top:var(--count-plain-y)}
+.dc-countdown[data-custom="true"]{height:24px;color:var(--color-error-500)}
+.dc-countdown__digit{display:inline-flex;align-items:center;justify-content:center;width:var(--count-digit);height:var(--count-digit);border-radius:var(--count-radius);background:var(--color-error-50);font-size:var(--count-digit-font);font-weight:var(--count-weight)}
+.dc-countdown__colon{display:inline-flex;align-items:center;justify-content:center;width:16px;height:var(--count-colon-h);font-size:var(--count-font);font-weight:400}
+/* Image — Figma 116:5899 / 117:6349 */
+.dc-image{position:relative;display:inline-flex;width:108px;height:108px;flex:none;overflow:hidden;border-radius:12px;background:var(--color-fill-subtle);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;font-weight:400;line-height:1.4;vertical-align:top;align-items:center;justify-content:center;box-sizing:border-box}
+.dc-image__photo{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.dc-image__overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:8px;color:var(--color-text-inverse);background:var(--color-overlay-backdrop);white-space:nowrap}
+.dc-image__overlay.is-stacked{flex-direction:column;gap:8px}
+.dc-image__glyph{display:block;flex:none;mask-repeat:no-repeat;mask-position:center;mask-size:contain;background:var(--color-text-inverse)}
+.dc-image__glyph.is-spinner{width:24px;height:24px;animation:dc-image-spin 1s linear infinite}
+.dc-image__glyph.is-failure{width:25px;height:25px}
+.dc-image__glyph.is-placeholder{width:32px;height:32px;background:var(--color-fill-disabled)}
+.dc-image__label{flex:none;line-height:1.4;font:inherit}
+@keyframes dc-image-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.dc-image__glyph.is-spinner{animation:none}}
+
+/* NoticeBar — Figma 118:6537 */
+.dc-notice{box-sizing:border-box;position:relative;display:flex;align-items:flex-start;gap:8px;padding:8px 16px;width:375px;max-width:100%;min-height:36px;border:0;border-radius:0;box-shadow:none;text-align:left;background:var(--notice-bg);color:var(--notice-fg);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;font-weight:400;line-height:20px;overflow-wrap:anywhere;}
+.dc-notice[data-state="成功"]{--notice-bg:var(--color-primary-50);--notice-fg:var(--color-primary-500)}
+.dc-notice[data-state="错误"]{--notice-bg:var(--color-error-50);--notice-fg:var(--color-error-500)}
+.dc-notice[data-state="提醒"]{--notice-bg:var(--color-warning-50);--notice-fg:var(--color-warning-500)}
+.dc-notice.has-title{min-height:55px}
+.dc-notice.has-more{align-items:flex-start;cursor:pointer;appearance:none;user-select:none;}
+.dc-notice__text{display:flex;flex:1 1 0;min-width:0;flex-direction:column;gap:2px;justify-content:center;}
+.dc-notice__title{font:inherit;line-height:20px;margin:0;}
+.dc-notice.has-title .dc-notice__title{font-weight:var(--dc-font-medium,500);}
+.dc-notice__desc{font-size:12px;font-weight:400;line-height:17px;color:var(--color-text-secondary);}
+.dc-notice__glyph{display:block;width:14px;height:14px;flex:none;background:currentColor;mask-size:contain;mask-repeat:no-repeat;mask-position:center;}
+.dc-notice__leading,.dc-notice__action{position:relative;display:flex;align-items:center;justify-content:center;flex:none;height:20px;width:14px;color:inherit;}
+.dc-notice__leading{width:16px}.dc-notice__leading .dc-notice__glyph{width:16px;height:16px;}
+button.dc-notice__action{appearance:none;border:0;background:transparent;padding:0;cursor:pointer;outline-offset:3px;box-shadow:none;}
+button.dc-notice__action:before{content:"";position:absolute;inset:-8px -16px;}
+.dc-notice.has-more:focus-visible,.dc-notice__action:focus-visible{outline:2px solid var(--notice-fg);outline-offset:2px;}
+.dc-notice.has-more:hover .dc-notice__action,button.dc-notice__action:hover{opacity:.75;}
+.dc-notice.has-more:active .dc-notice__action,button.dc-notice__action:active{opacity:.5;}
+
+/* Selection — original Figma 20px canvas, 16/18px control, exact check glyph. */
+.dc-selection-glyph{position:relative;display:inline-block;width:20px;height:20px;flex:0 0 20px;vertical-align:middle;color:var(--color-fill-muted);pointer-events:none}
+.dc-selection-glyph__shape{position:absolute;inset:2px;box-sizing:border-box;border:1px solid var(--color-fill-muted);border-radius:4px;background:transparent}
+.dc-selection-glyph[data-scene="单选"] .dc-selection-glyph__shape{inset:1px;border-radius:100px}
+.dc-selection-glyph[data-disabled="true"] .dc-selection-glyph__shape{background:var(--color-fill-interactive)}
+.dc-selection-glyph[data-checked="true"] .dc-selection-glyph__shape{background:var(--color-primary-500);border-color:var(--color-primary-500)}
+.dc-selection-glyph[data-checked="true"][data-disabled="true"] .dc-selection-glyph__shape{background:var(--color-primary-200);border-color:var(--color-primary-200)}
+.dc-selection-glyph__check{position:absolute;inset:0;background:currentColor;mask-size:20px 20px;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:20px 20px;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
+.dc-selection-glyph[data-checked="true"]{color:var(--color-text-inverse)}
+.dc-selection-glyph[data-scene="单icon"][data-checked="true"]{color:var(--color-primary-500)}
+.dc-selection-glyph[data-scene="单icon"][data-checked="true"][data-disabled="true"]{color:var(--color-primary-200)}
+.dc-selection-glyph[data-scene="单icon"][data-checked="false"][data-disabled="true"]{color:var(--color-fill-interactive)}
+.dc-selection-control,.dc-selection-row{position:relative;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;font-weight:400;line-height:22px;color:var(--color-text-primary);background:transparent}
+.dc-selection-control{height:22px;width:max-content;max-width:100%;white-space:nowrap}
+.dc-selection-control.no-label{height:20px;width:20px}
+.dc-selection-control::before{content:"";position:absolute;inset:-11px -4px;cursor:inherit}
+.dc-selection-unit::before,.dc-selection-box.no-label::before{inset:-12px}
+.dc-selection-input{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%);margin:0!important;pointer-events:none}
+.dc-selection-control:has(.dc-selection-input:focus-visible) .dc-selection-glyph,.dc-selection-row:has(.dc-selection-input:focus-visible){outline:2px solid var(--color-primary-500);outline-offset:2px;border-radius:4px}
+.dc-selection-control[data-disabled="true"],.dc-selection-row[data-disabled="true"]{cursor:not-allowed;color:var(--color-text-disabled)}
+.dc-selection-group{display:flex;align-items:center;gap:24px;flex-wrap:wrap;width:max-content;max-width:100%;padding:11px 4px;box-sizing:content-box}
+.dc-selection-group.is-vertical{flex-direction:column;align-items:flex-start;gap:20px}
+.dc-selection-group.is-vertical .dc-selection-control::before{inset:-10px -4px}
+.dc-selection-list{display:flex;flex-direction:column;width:375px;max-width:100%;box-sizing:border-box;background:var(--color-fill-white);padding:0 16px}
+.dc-selection-row{display:flex;width:100%;min-height:54px;padding:16px 0;box-shadow:inset 0 -0.5px 0 var(--color-border-default)}
+.dc-selection-row::before{content:"";position:absolute;inset:0 -16px;cursor:inherit}
+.dc-selection-row.is-right{justify-content:space-between}
+.dc-selection-row.is-right.is-selected:not([data-disabled="true"]){color:var(--color-primary-500);font-weight:var(--dc-font-medium,500)}
+.dc-selection-row .dc-selection-label{min-width:0;overflow-wrap:anywhere}
+
+/* 吸底按钮 · Figma 135:2871; reuse the existing Button and Icon primitives. */
+.dc-bottom-bar { box-sizing:border-box; background:var(--color-fill-white); color:var(--color-text-primary); font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif; max-width:100%; }
+.dc-bottom-bar.is-fixed { position:fixed; bottom:0; left:50%; transform:translateX(-50%); z-index:100; padding-bottom:env(safe-area-inset-bottom,0px); }
+.dc-bottom-bar__row { display:flex; box-sizing:border-box; align-items:center; gap:8px; padding:8px 16px; width:100%; }
+.dc-bottom-bar__row.has-icon-actions { padding-left:8px; }
+.dc-bottom-bar__button.dc-button { flex:1 1 0; min-width:0; gap:4px; }
+.dc-bottom-bar__button.dc-button > span { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.dc-bottom-bar__icon-group { display:flex; flex:none; align-items:center; }
+.dc-bottom-bar__icon-action { appearance:none; border:0; background:transparent; color:var(--color-text-primary); padding:0 8px; min-width:40px; height:44px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font:400 10px/1.4 "DC PingFang","PingFang SC","Microsoft YaHei",sans-serif; cursor:pointer; box-sizing:border-box; white-space:nowrap; }
+.dc-bottom-bar__icon-action:hover:not(:disabled) { color:var(--color-primary-500); }
+.dc-bottom-bar__icon-action:active:not(:disabled) { color:var(--color-primary-600); }
+.dc-bottom-bar__icon-action:disabled { color:var(--color-text-disabled); cursor:not-allowed; }
+.dc-bottom-bar__icon-action:focus-visible { outline:2px solid var(--color-primary-400); outline-offset:-2px; border-radius:4px; }
+
+/* 日期选择器：五种 Figma 变体，业务层不模拟系统指示条。 */
+.dc-date-picker{position:fixed;inset:0;z-index:1000;display:flex;align-items:flex-end;justify-content:center;background:var(--color-overlay-backdrop);box-sizing:border-box;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;color:var(--color-text-primary);overflow:hidden}
+.dc-date-picker.is-embedded{position:relative;inset:auto;z-index:auto;max-width:100%;flex:none}
+.dc-date-panel{background:var(--color-fill-white);width:100%;max-width:100%;border-radius:16px 16px 0 0;overflow:hidden;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);max-height:100%;display:flex;flex-direction:column}
+.dc-date-picker.is-embedded .dc-date-panel{padding-bottom:0}
+.dc-date-header{height:54px;display:flex;justify-content:space-between;align-items:center;padding:0 16px;box-sizing:border-box;flex:none}
+.dc-date-header button{border:0;background:transparent;cursor:pointer;font:400 16px/1.4 "DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;color:var(--color-text-tertiary);padding:0;min-height:44px;min-width:44px;text-align:left}
+.dc-date-header button:last-child{color:var(--color-primary-500);text-align:right}
+.dc-date-header button:hover,.dc-date-header button:active{color:var(--color-primary-600)}
+.dc-date-wheels{height:220px;position:relative;display:flex;flex:none;overflow:hidden}
+.dc-date-wheel{flex:1;min-width:0;height:220px;touch-action:none;user-select:none;cursor:ns-resize;outline-offset:-2px}
+.dc-date-wheel__item{height:44px;display:flex;align-items:center;justify-content:center;font:400 16px/1.4 "DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;white-space:nowrap;overflow:hidden;box-sizing:border-box}
+.dc-date-wheel__item.distance-1{opacity:.30}.dc-date-wheel__item.distance-2{opacity:.12}
+.dc-date-wheel-lines{position:absolute;pointer-events:none;top:88px;height:44px;left:0;right:0;box-sizing:border-box;border-block:1px solid var(--color-border-default)}
+.dc-date-panel.is-calendar{height:calc(100% - 44px);min-height:0}
+.dc-date-nav{flex:none}
+.dc-date-nav .dc-navigation__icon-button{color:var(--color-text-tertiary)}
+.dc-date-nav .dc-navigation__icon-button:hover{color:var(--color-primary-500)}
+.dc-date-weekdays,.dc-date-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding-inline:16px;box-sizing:border-box}
+.dc-date-weekdays{height:48px;flex:none;align-items:center;text-align:center;font-size:12px}
+.dc-date-months{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
+.dc-date-months::-webkit-scrollbar{display:none}
+.dc-date-month{margin:0 0 8px;padding:0}
+.dc-date-month h4{height:44px;display:flex;align-items:center;font:var(--dc-font-medium,500) 14px/1.4 "DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;margin:0;padding:0 28px}
+.dc-date-day{height:44px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;padding:0;color:var(--color-text-primary);font:400 14px/1.4 "DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;cursor:pointer;touch-action:manipulation}
+.dc-date-day span{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;box-sizing:border-box}
+.dc-date-panel.is-multi .dc-date-day span{border-radius:6px}
+.dc-date-blank{height:44px;pointer-events:none}
+.dc-date-day.is-highlight span,.dc-date-day:not(:disabled):hover:not(.is-selected) span{background:var(--color-primary-50);color:var(--color-primary-500)}
+.dc-date-day.is-selected span{background:var(--color-primary-400);color:var(--color-text-inverse)}
+.dc-date-day:focus-visible,.dc-date-header button:focus-visible,.dc-date-wheel:focus-visible{outline:2px solid var(--color-primary-500);outline-offset:-2px}
+.dc-date-panel .dc-bottom-bar{flex:none}
+
+/* OptionTag — Figma 149:3685 / 149:4278 */
+.dc-option-tag-unit{position:relative;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-width:0;min-height:44px;padding:12px 16px;border:0;border-radius:8px;background:var(--color-fill-subtle);color:var(--color-text-primary);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;font-weight:400;line-height:20px;white-space:nowrap;cursor:pointer;user-select:none;appearance:none}
+.dc-option-tag-unit.is-small{min-height:33px;padding:8px 16px;border-radius:6px;font-size:12px;line-height:17px}
+.dc-option-tag-unit.is-selected{background:var(--color-fill-white);color:var(--color-primary-500);font-weight:var(--dc-font-medium,500)}
+.dc-option-tag-unit.is-selected::after{content:"";position:absolute;inset:0;border:0.5px solid var(--color-primary-500);border-radius:inherit;pointer-events:none}
+.dc-option-tag-unit:disabled{background:var(--color-fill-subtle);color:var(--color-text-disabled);font-weight:400;cursor:not-allowed}
+.dc-option-tag-unit:not(:disabled):hover{color:var(--color-primary-500)}
+.dc-option-tag-unit:not(:disabled):active{color:var(--color-primary-600)}
+.dc-option-tag-unit:focus-visible{outline:2px solid var(--color-primary-500);outline-offset:2px}
+.dc-option-tag-group{display:flex;gap:8px;align-items:center;max-width:100%;box-sizing:border-box}
+.dc-option-tag-group>.dc-option-tag-unit{flex:1 1 0;overflow:hidden;text-overflow:ellipsis;display:block}
+.dc-option-tag-group.is-vertical{flex-direction:column;align-items:stretch}
+.dc-option-tag-group.is-vertical>.dc-option-tag-unit{flex:0 0 auto;width:100%;text-align:left}
+
+/* Input / Form — Figma 154:4802, 159:5316 */
+.dc-input-field,.dc-form{font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;color:var(--color-text-primary);font-size:14px;line-height:20px;box-sizing:border-box;max-width:100%;min-width:0;text-align:left;display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.dc-input-label{display:flex;gap:6px;align-items:center;min-height:20px;flex-wrap:wrap;font-weight:400}.dc-input-required,.dc-input-error{color:var(--color-error-500)}.dc-input-explanation,.dc-input-error{font-size:12px;line-height:17px}.dc-input-explanation{color:var(--color-text-tertiary)}
+.dc-input-box{display:flex;align-items:center;gap:12px;width:100%;height:44px;box-sizing:border-box;padding:12px;border:0;box-shadow:inset 0 0 0 .5px var(--color-border-default);border-radius:12px;background:var(--color-fill-subtle);color:var(--color-text-primary);font:inherit;text-align:left;min-width:0}.dc-input-box.is-active,.dc-input-box:focus-within{background:var(--color-fill-white);box-shadow:inset 0 0 0 .5px var(--color-primary-200)}.dc-input-box.is-error{box-shadow:inset 0 0 0 .5px var(--color-error-500)}.dc-input-box.is-disabled{color:var(--color-text-disabled);cursor:not-allowed}.dc-input-box input,.dc-input-box textarea{border:0;background:transparent;outline:0;padding:0;margin:0;font:inherit;line-height:20px;color:inherit;caret-color:var(--color-primary-500);min-width:0;flex:1;width:100%;box-sizing:border-box}.dc-input-box input::placeholder,.dc-input-box textarea::placeholder,.dc-input-choice-value.is-placeholder,.dc-input-count{color:var(--color-text-tertiary);opacity:1}.dc-input-unit{color:var(--color-text-secondary)}.dc-input-count,.dc-input-unit{flex:none;white-space:nowrap}.dc-input-area{height:108px;flex-direction:column;align-items:stretch;gap:4px}.dc-input-area textarea{resize:none;min-height:0}.dc-input-area-count{text-align:right;color:var(--color-text-disabled);font-size:10px;line-height:14px;flex:none}
+.dc-input-choice{position:relative;min-width:0}.dc-input-choice>button,.dc-input-add,.dc-input-remove{cursor:pointer}.dc-input-choice-value{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dc-input-menu{position:absolute;left:0;right:0;top:calc(44px + 6px);z-index:20;background:var(--color-fill-white);border:1px solid var(--color-border-default);border-radius:12px;padding:6px;display:grid;gap:2px}.dc-input-menu button{border:0;border-radius:6px;background:transparent;text-align:left;padding:10px 12px;color:var(--color-text-primary);font:inherit;cursor:pointer}.dc-input-menu button:hover,.dc-input-menu button[aria-selected=true]{background:var(--color-primary-50);color:var(--color-primary-600)}
+.dc-input-images{display:flex;flex-wrap:wrap;gap:8px}.dc-input-photo,.dc-input-add{width:80px;height:80px;border-radius:12px;flex:none;position:relative;overflow:hidden;box-sizing:border-box}.dc-input-photo img{width:100%;height:100%;object-fit:cover;display:block}.dc-input-add{justify-content:center}.dc-input-remove{position:absolute;top:0;right:0;display:grid;place-items:center;width:26px;height:26px;padding:6px;border:0;border-radius:0 12px 0 12px;background:var(--color-overlay-backdrop)}.dc-input-field .dc-option-tag-unit{min-width:0;padding-left:4px;padding-right:4px}.dc-form{gap:24px}.dc-form-actions{display:flex;gap:8px}.dc-form-actions>.dc-button{flex:1}.dc-input-field .dc-date-picker.is-embedded{margin-top:8px}.dc-input-field button:focus-visible{outline:2px solid var(--color-primary-500);outline-offset:2px}
+/* Reusable single-choice bottom sheet; uses the existing navigation and selection list. */
+.dc-selection-sheet{position:fixed;inset:0;z-index:1000;display:flex;align-items:flex-end;justify-content:center;background:var(--color-overlay-backdrop);overflow:hidden;box-sizing:border-box;color:var(--color-text-primary);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;animation:dc-sheet-fade .18s ease-out both}
+.dc-selection-sheet.is-embedded{position:relative;inset:auto;z-index:auto;width:100%;height:340px}
+.dc-selection-sheet-panel{display:flex;flex-direction:column;width:100%;max-height:100%;min-height:0;overflow:hidden;background:var(--color-fill-white);border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom,0px);animation:dc-sheet-slide .24s cubic-bezier(.2,.7,.2,1) both;box-sizing:border-box}
+.dc-selection-sheet.is-embedded .dc-selection-sheet-panel{padding-bottom:0}
+.dc-selection-sheet-panel>.dc-navigation{flex:none}.dc-selection-sheet-options{min-height:0;overflow:auto;overscroll-behavior:contain}.dc-selection-sheet-options .dc-selection-list{width:100%}
+@keyframes dc-sheet-fade{from{opacity:0}to{opacity:1}}@keyframes dc-sheet-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.dc-selection-sheet,.dc-selection-sheet-panel{animation:none}}
+.dc-selection-sheet-options .dc-selection-row::before{pointer-events:none}
+
+/* Figma 159:5669 · Section title */
+.dc-title{box-sizing:border-box;max-width:100%;display:flex;align-items:center;gap:12px;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.4;color:var(--color-text-primary)}
+.dc-title--large{height:54px}.dc-title--small{height:44px}
+.dc-title-content{display:flex;align-items:center;gap:6px;flex:1;min-width:0;white-space:nowrap;overflow:hidden}
+.dc-title-text{font-size:16px;font-weight:var(--dc-font-medium,500);flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}.dc-title--small .dc-title-text{font-size:14px}
+.dc-title-description{font-size:12px;font-weight:400;color:var(--color-text-tertiary);min-width:0;overflow:hidden;text-overflow:ellipsis}
+.dc-title-action-slot{display:flex;align-items:center;flex:none;align-self:stretch}
+.dc-title-action{display:inline-flex;align-items:center;justify-content:center;align-self:stretch;border:0;padding:0;background:transparent;color:var(--color-text-tertiary);font:inherit;font-size:12px;font-weight:400;cursor:pointer;white-space:nowrap;user-select:none}
+.dc-title-action:hover{color:var(--color-primary-500)}.dc-title-action:active{color:var(--color-primary-600)}.dc-title-action:focus-visible{outline:2px solid var(--color-primary-200);outline-offset:2px;border-radius:4px}
+
+/* Figma Input disabled variants: retain normal surface, border and heading. */
+.dc-input-field.is-disabled .dc-input-box,.dc-input-field.is-disabled .dc-input-box:focus-within{background:var(--color-fill-subtle);box-shadow:inset 0 0 0 .5px var(--color-border-default);color:var(--color-text-disabled);cursor:not-allowed}.dc-input-field.is-disabled input,.dc-input-field.is-disabled textarea{cursor:not-allowed;-webkit-text-fill-color:var(--color-text-disabled);opacity:1}.dc-input-field.is-disabled .dc-input-box input::placeholder,.dc-input-field.is-disabled .dc-input-box textarea::placeholder,.dc-input-field.is-disabled .dc-input-choice-value.is-placeholder{color:var(--color-text-disabled);opacity:1}.dc-input-field.is-disabled .dc-input-add{cursor:not-allowed}.dc-input-field.is-disabled .dc-input-box input,.dc-input-field.is-disabled .dc-input-box textarea{caret-color:transparent}
+
+/* Selection sheet: Figma 166:6956. Device chrome is not part of the component. */
+.dc-selection-sheet-content{display:flex;flex-direction:column;gap:16px;min-height:0;overflow:hidden;width:100%}
+.dc-selection-sheet-content>.dc-bottom-bar{flex:none}
+.dc-selection-sheet[data-multiple="false"] .dc-selection-sheet-content{padding-bottom:16px;box-sizing:border-box}
+.dc-selection-sheet-nav .dc-navigation__icon-button{color:var(--color-text-tertiary)}
+.dc-selection-sheet-nav .dc-navigation__icon-button:hover{color:var(--color-primary-500)}
+.dc-selection-sheet-nav .dc-navigation__icon-button:active{color:var(--color-primary-600)}
+
+/* Dialog — Figma 166:9689 */
+.dc-dialog-overlay{position:fixed;inset:0;z-index:1000;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:16px 44px;background:var(--color-overlay-backdrop);font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;color:var(--color-text-primary);animation:dc-sheet-fade .18s ease-out both}
+.dc-dialog-overlay.is-embedded{position:absolute;inset:0;width:100%;height:100%;z-index:3}
+.dc-dialog-panel{width:100%;max-width:287px;max-height:100%;min-height:0;display:flex;flex-direction:column;border-radius:16px;background:var(--color-fill-white);overflow:hidden;outline:0;animation:dc-dialog-in .22s ease-out both;box-sizing:border-box}
+.dc-dialog-panel>.dc-navigation{flex:none}.dc-dialog-nav .dc-navigation__icon-button{color:var(--color-text-tertiary)}.dc-dialog-nav .dc-navigation__icon-button:hover{color:var(--color-primary-500)}.dc-dialog-nav .dc-navigation__icon-button:active{color:var(--color-primary-600)}
+.dc-dialog-scroll{overflow:auto;min-height:0;overscroll-behavior:contain}.dc-dialog-message{padding:6px 20px;text-align:center;font-size:14px;font-weight:400;line-height:20px;color:var(--color-text-secondary);white-space:pre-wrap;overflow-wrap:anywhere}.dc-dialog-message.is-auxiliary{font-size:12px;line-height:17px;color:var(--color-text-tertiary);text-align:left}
+.dc-dialog-form{padding:12px 20px}.dc-dialog-actions{flex:none;display:flex;gap:12px;padding:12px 20px 20px}.dc-dialog-actions>.dc-button{flex:1;min-width:0;padding-inline:8px}.dc-dialog-actions>.dc-button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes dc-dialog-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.dc-dialog-overlay,.dc-dialog-panel{animation:none}}@media(max-width:320px){.dc-dialog-overlay{padding-inline:20px}}
+
+/* Steps — four source sets, using shared Figma colors and typography. */
+.dc-steps,.dc-step-item,.dc-step-icon,.dc-step-dot{box-sizing:border-box;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.4}
+.dc-steps{display:flex;max-width:100%;gap:0;align-items:flex-start}.dc-steps--vertical{flex-direction:column}.dc-steps--horizontal>.dc-step-item{flex:1 1 0;min-width:0}.dc-steps--vertical>.dc-step-item{width:100%}
+.dc-step-item{position:relative;display:flex;flex-direction:column;min-width:0;border:0;padding:0;background:transparent;text-align:left;align-items:stretch;color:var(--color-text-primary);font-weight:400;overflow-wrap:anywhere;flex:none}.dc-step-item--horizontal{gap:5px;justify-content:flex-start;align-items:center}.dc-step-item--horizontal.is-mini{gap:4px}.dc-step-item--vertical{min-height:64px;gap:0}.dc-step-track{display:flex;align-items:center;gap:8px;width:100%;height:18px}.is-mini .dc-step-track{gap:4px;height:20px}.dc-step-line{display:block;height:1px;background:var(--color-border-default);flex:1;min-width:0}.dc-step-line.is-complete,.dc-step-vertical-line.is-complete{background:var(--color-primary-500)}.dc-step-line.is-hidden{visibility:hidden}
+.dc-step-icon{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;flex:none;border-radius:50%;font-size:12px;font-weight:var(--dc-font-medium,500);line-height:18px}.dc-step-icon img,.dc-step-dot img{display:block;flex:none}.dc-step-icon--complete{background:var(--color-primary-50);color:var(--color-primary-500)}.dc-step-icon--active{background:var(--color-primary-500);color:var(--color-text-inverse)}.dc-step-icon--wait{background:var(--color-fill-subtle);color:var(--color-text-tertiary)}.dc-step-icon--error{background:var(--color-error-500);color:var(--color-text-inverse)}.dc-step-dot{display:inline-flex;flex:none;width:20px;height:20px}
+.dc-step-content{display:flex;flex-direction:column;text-align:center;align-items:center;width:100%;min-width:0}.dc-step-title{font-size:14px;line-height:20px;color:var(--color-text-primary);font-weight:400}.dc-step-description{font-size:12px;line-height:17px;color:var(--color-text-secondary);font-weight:400}.dc-step-item--active .dc-step-title{color:var(--color-primary-500);font-weight:var(--dc-font-medium,500)}.dc-step-item--wait .dc-step-title,.dc-step-item--wait .dc-step-description,.dc-step-item--error.dc-step-item--vertical .dc-step-description{color:var(--color-text-tertiary)}.dc-step-item--error .dc-step-title{color:var(--color-error-500)}
+.dc-step-header{display:flex;align-items:center;gap:12px;min-height:20px}.dc-step-vertical-description{display:block;padding:2px 0 0 30px}.is-mini .dc-step-vertical-description{padding-left:32px}.dc-step-vertical-line{position:absolute;left:8.5px;width:1px;top:24px;bottom:4px;background:var(--color-border-default)}.is-mini .dc-step-vertical-line{left:9.5px}.dc-step-item.is-clickable{cursor:pointer;-webkit-tap-highlight-color:transparent}.dc-step-item.is-clickable:disabled{cursor:not-allowed}.dc-step-item.is-clickable:focus-visible{outline:2px solid var(--color-primary-500);outline-offset:2px;border-radius:4px}
+/* Toast — original Figma 168:11787 */
+.dc-toast-layer{position:fixed;inset:0;z-index:1100;display:grid;place-items:center;pointer-events:none;padding:16px;box-sizing:border-box}
+.dc-toast-layer.is-embedded{position:absolute;z-index:8}
+.dc-toast{box-sizing:border-box;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:max-content;max-width:100%;padding:16px;border-radius:4px;background:var(--color-toast-background);color:var(--color-text-inverse);font-family:"DC PingFang","PingFang SC",sans-serif;font-size:16px;line-height:22px;font-weight:400;text-align:center;pointer-events:none}
+.dc-toast-icon{display:block;flex:none;width:24px;height:24px}.dc-toast-text{overflow-wrap:anywhere;min-width:0;max-width:100%}.dc-toast-icon.is-spinning{animation:dc-toast-spin .9s linear infinite}@keyframes dc-toast-spin{to{transform:rotate(360deg)}}
+.dc-toast-fade-enter-active,.dc-toast-fade-leave-active{transition:opacity .15s ease}.dc-toast-fade-enter-from,.dc-toast-fade-leave-to{opacity:0}@media(prefers-reduced-motion:reduce){.dc-toast-icon.is-spinning,.dc-toast-fade-enter-active,.dc-toast-fade-leave-active{animation:none;transition:none}}
+
+/* 下拉弹层 · Figma 169:12807. Top-aligned panel, no extra header or bottom actions. */
+.dc-dropdown-sheet{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:stretch;background:var(--color-overlay-backdrop);box-sizing:border-box;overflow:hidden;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif}
+.dc-dropdown-sheet.is-embedded{position:absolute;z-index:5}.dc-dropdown-sheet.is-inline{position:relative;inset:auto;width:375px;max-width:100%;z-index:0}
+.dc-dropdown-sheet-panel{width:100%;max-height:100%;flex:none;overflow:auto;overscroll-behavior:contain;background:var(--color-fill-white);outline:none;box-sizing:border-box}
+.dc-dropdown-sheet-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:16px;box-sizing:border-box}
+.dc-dropdown-sheet-grid>.dc-option-tag-unit{min-width:0;width:100%;display:block;overflow:hidden;text-overflow:ellipsis}
+.dc-dropdown-sheet-panel .dc-selection-list{width:100%}.dc-dropdown-sheet-panel .dc-selection-row:last-child{box-shadow:none}
+.dc-dropdown-sheet-enter-active,.dc-dropdown-sheet-leave-active{transition:opacity .18s ease}.dc-dropdown-sheet-enter-active .dc-dropdown-sheet-panel,.dc-dropdown-sheet-leave-active .dc-dropdown-sheet-panel{transition:transform .18s ease}.dc-dropdown-sheet-enter-from,.dc-dropdown-sheet-leave-to{opacity:0}.dc-dropdown-sheet-enter-from .dc-dropdown-sheet-panel,.dc-dropdown-sheet-leave-to .dc-dropdown-sheet-panel{transform:translateY(-8px)}
+@media(prefers-reduced-motion:reduce){.dc-dropdown-sheet-enter-active,.dc-dropdown-sheet-leave-active,.dc-dropdown-sheet-enter-active .dc-dropdown-sheet-panel,.dc-dropdown-sheet-leave-active .dc-dropdown-sheet-panel{transition:none}}
+/* Figma 下拉面板 / 子单元 */
+.dc-dropdown-panel{position:relative;width:100%;min-width:0;font-family:"DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;flex:none;box-sizing:border-box}
+.dc-dropdown-panel-bar{display:flex;align-items:center;width:100%;height:52px;box-sizing:border-box;background:var(--color-fill-white);overflow-x:auto;scrollbar-width:none}
+.dc-dropdown-panel-bar.is-small{height:50px}.dc-dropdown-panel-bar::-webkit-scrollbar{display:none}
+.dc-dropdown-panel-item{appearance:none;display:flex;align-items:center;justify-content:center;gap:4px;height:52px;padding:15px;border:0;background:transparent;color:var(--color-text-primary);font:400 16px/22px "DC PingFang","PingFang SC","Microsoft YaHei",sans-serif;white-space:nowrap;cursor:pointer;box-sizing:border-box;min-width:0;user-select:none}
+.dc-dropdown-panel-item.is-small{height:50px;font-size:14px;line-height:20px}.dc-dropdown-panel-item.is-selected{color:var(--color-primary-500);font-weight:var(--dc-font-medium,500)}.dc-dropdown-panel-item:disabled{color:var(--color-text-disabled);cursor:not-allowed}.dc-dropdown-panel-item:focus-visible{outline:1px solid var(--color-primary-500);outline-offset:-2px;border-radius:4px}
+.dc-dropdown-panel-label{overflow:hidden;text-overflow:ellipsis}.dc-dropdown-panel-arrow{width:12px;height:12px;flex:none;mask-repeat:no-repeat;mask-position:center;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center;background:var(--color-fill-disabled)}
+.dc-dropdown-panel-item.is-selected .dc-dropdown-panel-arrow{background:var(--color-primary-500)}
+.dc-dropdown-panel[data-align="居中"] .dc-dropdown-panel-item{flex:1 1 0;padding-inline:4px}.dc-dropdown-panel[data-align="左对齐"] .dc-dropdown-panel-bar,.dc-dropdown-panel[data-align="右对齐"] .dc-dropdown-panel-bar{gap:20px;padding:0 16px}.dc-dropdown-panel[data-align="左对齐"] .dc-dropdown-panel-bar{justify-content:flex-start}.dc-dropdown-panel[data-align="右对齐"] .dc-dropdown-panel-bar{justify-content:safe flex-end}.dc-dropdown-panel:not([data-align="居中"]) .dc-dropdown-panel-item{flex:none;padding-inline:0}
+.dc-dropdown-panel.is-inline .dc-dropdown-sheet{width:100%}
+
+
+@font-face{font-family:"DC PingFang";src:local("PingFangSC-Regular"),local("PingFang SC Regular");font-weight:400}
+@font-face{font-family:"DC PingFang";src:local("PingFangSC-Medium"),local("PingFang SC Medium");font-weight:500}
+:root{--dc-font-medium:500}
+
+
+.dc-search{display:flex;align-items:center;gap:6px;width:343px;max-width:100%;min-width:0}
+.dc-search-field{display:flex;align-items:center;position:relative;flex:1;min-width:0;gap:8px;height:36px;padding:8px 12px;box-sizing:border-box;border-radius:12px;background:var(--color-fill-white);box-shadow:inset 0 0 0 .5px var(--color-border-default);cursor:text}
+.dc-search[data-open=true] .dc-search-field{box-shadow:inset 0 0 0 .5px var(--color-primary-200)}
+.dc-search input{flex:1;min-width:0;height:20px;margin:0;padding:0;border:0;outline:none;background:transparent;font:400 14px/1.4 "DC PingFang","PingFang SC",sans-serif;color:var(--color-text-primary);caret-color:var(--color-primary-500)}
+.dc-search input::placeholder{color:var(--color-text-tertiary);opacity:1}
+.dc-search button{border:0;background:transparent;display:flex;align-items:center;justify-content:center;min-height:32px;padding:0;margin:0;cursor:pointer}
+.dc-search img{display:block;flex:none}
+.dc-search-caret{position:absolute;left:36px;top:10px;height:16px;width:1px;background:var(--color-primary-500)}
+.dc-empty-image{flex:none;max-width:100%}
+.dc-empty-image img{display:block;width:100%;height:auto}
+.dc-empty{display:flex;flex-direction:column;align-items:center;width:240px;max-width:100%;text-align:center;font-family:"DC PingFang","PingFang SC",sans-serif;line-height:1.4;overflow-wrap:anywhere}
+.dc-empty-title{font-size:16px;font-weight:var(--dc-font-medium,500);color:var(--color-text-primary);width:100%}
+.dc-empty-description{margin-top:2px;font-size:12px;font-weight:400;color:var(--color-text-tertiary);width:100%}
+.dc-empty-actions{margin-top:16px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;max-width:100%}
+.dc-empty-actions .dc-button{max-width:100%}
+.dc-empty-actions .dc-button span{overflow:hidden;text-overflow:ellipsis}
+.dc-empty-actions .dc-button--线框按钮{border:0;box-shadow:inset 0 0 0 .5px currentColor}
+.dc-empty-image{position:relative;aspect-ratio:1;overflow:hidden}.dc-empty-image .dc-empty-crop{position:absolute;overflow:hidden}.dc-empty-image .dc-empty-crop img{position:absolute;max-width:none}
+
+@font-face{font-family:'Lx DIN Alternate';src:local('DINAlternate-Bold'),local('DIN Alternate Bold');font-weight:700;font-display:swap}
+:root{--font-number:'Lx DIN Alternate','DIN Alternate',sans-serif;--divider-size:1px}
+.dc-divider{flex:none;background:var(--color-border-default);box-sizing:border-box}
+.dc-divider--horizontal{width:100%;height:1px}
+.dc-divider--vertical{height:100%;width:1px;min-height:24px}
+.dc-search{gap:0}
+.dc-search-back{width:0!important;min-width:0;opacity:0;overflow:hidden;transform:translateX(4px);transition:width .22s ease,opacity .18s ease,transform .22s ease}
+.dc-search[data-open=true] .dc-search-back{width:26px!important;opacity:1;transform:translateX(0)}
+.dc-search-field{transition:box-shadow .22s ease}
+@media(prefers-reduced-motion:reduce){.dc-search-back,.dc-search-field{transition:none}}
+
+.divider-resolution{width:100%;text-align:left}
+.divider-resolution p{font-size:13px;color:var(--color-text-secondary);margin:8px 0}
+.divider-viewport{max-width:100%;overflow:auto;border:1px solid #e5e6eb}
+.divider-canvas{background:#fff;position:relative;overflow:hidden}
+.divider-scaled{transform-origin:top left;display:flex;align-items:center;justify-content:center}
+.divider-scaled .dc-divider--vertical{height:60%;min-height:0}

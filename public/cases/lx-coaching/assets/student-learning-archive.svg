@@ -1,0 +1,5 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon">
+<path id="line" d="M9 15V6.75M9 6.75C9 5.09314 7.65686 3.75 6 3.75H3.75C2.92157 3.75 2.25 4.42157 2.25 5.25V11.25C2.25 12.0784 2.92157 12.75 3.75 12.75H6C6.48022 12.75 7.01978 13.0198 7.5 13.5L9 15L10.5 13.5C10.9802 13.0198 11.5198 12.75 12 12.75H14.25C15.0784 12.75 15.75 12.0784 15.75 11.25V5.25C15.75 4.42157 15.0784 3.75 14.25 3.75H12C10.3431 3.75 9 5.09314 9 6.75Z" stroke-linecap="round" stroke-linejoin="round" stroke="#202020" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+</g>
+</svg>
